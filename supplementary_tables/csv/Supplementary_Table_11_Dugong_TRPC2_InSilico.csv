@@ -1,0 +1,24 @@
+exon,elephant_ref_len_bp,elephant_splice,dugong_genomic_coord_CM057467_1,dugong_len_bp,dugong_delta_bp,dugong_splice,manatee_delta_bp,manatee_splice,splice_site_status,dugong_indels,dugong_premature_stops,functional_interpretation
+1,45,CC..GT,CM057467.1:75816627-75816671,45,0,CC..GT,0,CC..GT,canonical,none,none,
+2,142,AG..GT,CM057467.1:75818645-75818786,142,0,AG..GT,0,AG..GT,canonical,none,none,
+3,156,AG..GT,CM057467.1:75819575-75819730,156,0,AG..GT,0,AG..GT,canonical,none,none,
+4,179,AG..GT,CM057467.1:75821037-75821215,179,0,AG..GT,0,AG..GT,canonical,none,none,
+5,86,AG..GT,CM057467.1:75825208-75825293,86,0,AG..GT,0,AG..GT,canonical,none,none,
+6,173,AG..GT,CM057467.1:75825541-75825713,173,0,AG..GT,0,AG..GT,canonical,none,none,
+7,73,AG..GT,CM057467.1:75827537-75827609,73,0,AG..GT,0,AG..GT,canonical,none,none,
+8,224,AG..GT,CM057467.1:75829650-75829837,188,-36,AG..GT,-36,AG..GT,canonical,INS 6bp at nt 7 (in-frame: TCTAAC); DEL 3bp at nt 77 (in-frame: GGC); DEL 39bp at nt 132 (in-frame: GCAAACCCAAAGCAATGGACAGAGGCGACAACATCAACT),none,
+9,109,AG..GT,CM057467.1:75831073-75831181,109,0,AG..AT,0,AG..AT,donor GT->AT (shared with T. manatus),none,none,
+10,46,AG..GT,CM057467.1:75832116-75832161,46,0,AG..GT,0,AG..GT,canonical,none,none,
+11,714,AG..GT,CM057467.1:75833103-75833813,711,-3,AG..GT,48,AG..TA,canonical,INS 1bp at nt 9 (FS: A); DEL 4bp at nt 395 (FS: ATCA),"codon 72 (TGA @ CM057467.1:75,833,316); codon 81 (TAA @ CM057467.1:75,833,343); codon 91 (TGA @ CM057467.1:75,833,373); codon 123 (TAG @ CM057467.1:75,833,469); codon 131 (TGA @ CM057467.1:75,833,493)",Dugong +1bp (A) & -4bp (ATCA) frameshifts producing 5 premature stop codons in Ex11
+12,213,AG..GT,CM057467.1:75835425-75835637,213,0,AG..GT,0,AG..GT,canonical,none,none,
+13,165,AG..GT,CM057467.1:75836607-75836771,165,0,AG..GT,0,AG..GT,canonical,none,none,
+14,175,AG..GT,CM057467.1:75838349-75838523,175,0,AG..AT,0,AG..GT,donor GT->AT (dugong-specific),none,none,
+15,201,AG..GT,CM057467.1:75841374-75841548,175,-26,AG..GT,-26,AG..GT,canonical,DEL 26bp at nt 37 (FS: GGGCCTGCGCAGTTACCTCCTGGATT),none,"SHARED SIRENIAN 26-bp frameshift deletion (identical in T. manatus); premature TGA at Ex15 codon 58 (75,841,547) and Ex16 codons 61 & 72"
+16,163,AG..GT,CM057467.1:75841635-75841797,163,0,AG..GT,0,TG..GT,canonical,none,none,
+17,93,AG..GT,CM057467.1:75842857-75842946,90,-3,AG..GT,0,AA..GA,canonical,DEL 3bp at nt 48 (in-frame: CAA),none,
+18,193,AG..GT,CM057467.1:75847011-75847203,193,0,AG..GT,0,AG..GC,canonical,none,none,
+19,128,AG..GT,CM057467.1:75847762-75847889,128,0,AG..GT,0,AG..GT,canonical,none,none,
+20,79,AG..GT,CM057467.1:75848021-75848099,79,0,AG..GT,0,AG..GT,canonical,none,none,
+21,130,AG..GT,CM057467.1:75850411-75850540,130,0,AG..GT,0,AG..GT,canonical,none,none,
+22,392,AG..GT,CM057467.1:75851479-75851870,392,0,AG..AC,0,AG..AC,canonical,none,"codon 47 (TGA @ CM057467.1:75,851,619)","Dugong-specific nonsense CGA (Arg) -> TGA (Stop) at Ex22 codon 47 (75,851,619)"
+SUMMARY,3879,GCF_030014295.1 (XP_064144687.1),"GCA_030035585.1 CM057467.1:75,810,000-75,860,000 (0 N-bases)",50001,0,EGAPx PS065_010140 LOW QUALITY PROTEIN,0,GCF_000243295.1 (NW_004444024.1),Pseudogenized in stem Sirenia,Blind LOOO P(AOB)=0.926 -> in silico s=-1 P(AOB)=0.420,Full formula P(AOB): 0.922 -> 0.185,Binary LOOO n=107: 106/107 (99.1%) -> 107/107 (100.0%) (Brier 0.0207 -> 0.0143); 3-state n=56: 55/56 -> 56/56 (100.0%)

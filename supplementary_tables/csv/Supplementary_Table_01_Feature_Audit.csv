@@ -1,0 +1,201 @@
+feature_name,feature_view,category,modeling_role,status
+log1p_complete_OR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_complete_TAAR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_complete_V1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_complete_V2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_complete_T1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_complete_T2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_OLR_complete,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_TR_complete,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+clr_OLR_OR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+clr_OLR_TAAR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+clr_OLR_V1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+clr_OLR_V2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_OR_airborne,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+log1p_OR_aquatic,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+OR_airborne_frac,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_entropy_OR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_eff_num_OR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_n_active_OR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_entropy_V2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_eff_num_V2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_n_active_V2R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_entropy_V1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_eff_num_V1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_n_active_V1R,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_entropy_TAAR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_eff_num_TAAR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_n_active_TAAR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_entropy_ALL_OLR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_eff_num_ALL_OLR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+subclade_n_active_ALL_OLR,summary_clean,Intact receptor tabular (30 family summaries),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_alpha,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_beta,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_delta,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_epsilon,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_eta,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_gamma,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_kappa,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_lambda,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_Lamp-a,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_Lamp-b,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_Lamp-c,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_theta,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_OR_zeta,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RA,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RB,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC10,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC11,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC12,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC13,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC14,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC5,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC6,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC7,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC8,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RC9,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD10,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD11,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD5,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD6,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD7,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD8,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V2R_V2RD9,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ancV1R,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA5,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_ORA6,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R10,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R11,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R5,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R6,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R7,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R8,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_V1R_V1R9,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARA1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARA2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARA3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARA4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARB1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARB2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARB3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARB4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_TAAR_TAARL,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1R1A,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1R1B,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1R2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1R3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1RA,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1RB,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T1R_T1RC,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RA,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RB,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RC,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RD,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE1,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE10,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE11,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE12,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE13,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE2,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE3,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE4,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE5,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE6,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE7,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE8,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+number.Complete7tm_T2R_T2RE9,subfamily_7tm,Intact receptor tabular (91 seven-transmembrane subfamilies),Retained (biological predictor),RETAINED
+OR_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+OR_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+OR_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+OR_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+OR_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+TAAR_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+TAAR_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+TAAR_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+TAAR_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+TAAR_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V1R_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V1R_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V1R_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V1R_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V1R_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V2R_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V2R_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V2R_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V2R_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+V2R_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T1R_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T1R_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T1R_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T1R_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T1R_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T2R_aa_pdist,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T2R_aa_site_sd,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T2R_aa_site_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T2R_aa2_h,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+T2R_aa2_js,sequence_clean,Intact protein sequence diversity (30 MAFFT descriptors),Retained (sequence predictor),RETAINED
+pseudo_frac_OR,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+pseudo_frac_TAAR,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+pseudo_frac_V1R,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+pseudo_frac_V2R,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+pseudo_frac_T1R,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+pseudo_frac_T2R,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+OLR_pseudo_frac,pseudo_frac,Isolated pseudogene fractions (7 family ratios),Isolated sensitivity control only,CONTROL_ONLY
+busco_quality,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+log10_genome_size,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+asm_chromosome,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+asm_scaffold,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+asm_contig,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+mean_olr_fragment_frac,confound_controls,Assembly & genome-size covariates,Isolated confound control only,CONTROL_ONLY
+log1p_trunc_OR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_OR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_OR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_OR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_trunc_TAAR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_TAAR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_TAAR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_TAAR,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_trunc_V1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_V1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_V1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_V1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_trunc_V2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_V2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_V2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_V2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_trunc_T1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_T1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_T1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_T1R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_trunc_T2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_edge_T2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+intact7tm_frac_T2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+fragment_frac_T2R,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_OLR_all_loci,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log10_genome_size,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+busco_quality,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+olr_per_gb,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+log1p_olr_per_gb,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+asm_chromosome,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+asm_scaffold,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+asm_contig,excluded_summary_proxy,Assembly fragmentation / non-7TM / edge proxy,Excluded by construction (zero leakage),EXCLUDED_PROXY
+raw_subfamily_Ambiguous_columns (n=75),excluded_raw_subfamily_proxy,Raw Ambiguous subfamily count columns,Excluded by construction (zero leakage),EXCLUDED_PROXY
+raw_subfamily_Edge_columns (n=85),excluded_raw_subfamily_proxy,Raw Edge subfamily count columns,Excluded by construction (zero leakage),EXCLUDED_PROXY
+raw_subfamily_Truncated_columns (n=88),excluded_raw_subfamily_proxy,Raw Truncated subfamily count columns,Excluded by construction (zero leakage),EXCLUDED_PROXY
+raw_subfamily_Completeno7tm_columns (n=84),excluded_raw_subfamily_proxy,Raw Completeno7tm subfamily count columns,Excluded by construction (zero leakage),EXCLUDED_PROXY

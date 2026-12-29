@@ -1,0 +1,478 @@
+{
+  "assemblies": {
+    "dugong": {
+      "accession": "GCA_030035585.1",
+      "chromosome": "CM057467.1",
+      "window": "75,810,000-75,860,000",
+      "length_bp": 50001,
+      "n_bases": 0,
+      "egapx_locus": "PS065_010140",
+      "egapx_flag": "LOW QUALITY PROTEIN (KAM9221782.1)"
+    },
+    "elephant_ref": {
+      "accession": "GCF_030014295.1",
+      "chromosome": "NC_087348.1",
+      "protein": "XP_064144687.1",
+      "intact_aa": 1292,
+      "exons": 22
+    },
+    "manatee_ref": {
+      "accession": "GCF_000243295.1",
+      "scaffold": "NW_004444024.1"
+    }
+  },
+  "key_inactivating_mutations": {
+    "shared_sirenian_exon15_deletion": {
+      "exon": 15,
+      "dugong_coord": "CM057467.1:75,841,374-75,841,548",
+      "deleted_bp": 26,
+      "deleted_seq": "GGGCCTGCGCAGTTACCTCCTGGATT",
+      "shared_with_manatee": true,
+      "consequence": "Frameshift in conserved TRPC2 transmembrane segment causing identical premature stop codons at Exon 15 codon 58 (TGA, CM057467.1:75,841,547) and Exon 16 codons 61 and 72 in both Dugong dugon and Trichechus manatus"
+    },
+    "shared_sirenian_exon9_splice_donor": {
+      "exon": 9,
+      "dugong_coord": "CM057467.1:75,831,182-75,831,183",
+      "mutation": "GT->AT",
+      "shared_with_manatee": true
+    },
+    "dugong_exon11_frameshifts_and_stops": {
+      "exon": 11,
+      "dugong_coord": "CM057467.1:75,833,103-75,833,813",
+      "mutations": [
+        "+1 bp insertion (A) at exon nt 9",
+        "-4 bp deletion (ATCA) at exon nt 395"
+      ],
+      "premature_stops_genomic": [
+        75833316,
+        75833343,
+        75833373,
+        75833469,
+        75833493
+      ]
+    },
+    "dugong_exon14_splice_donor": {
+      "exon": 14,
+      "dugong_coord": "CM057467.1:75,838,524-75,838,525",
+      "mutation": "GT->AT (canonical GT retained in elephant and manatee)"
+    },
+    "dugong_exon22_nonsense": {
+      "exon": 22,
+      "dugong_coord": "CM057467.1:75,851,619",
+      "mutation": "CGA (Arg) -> TGA (Stop) at exon 22 codon 47"
+    }
+  },
+  "model_prospective_validation": {
+    "sirenia_withheld_looo_manatee_check": 0.269881,
+    "sirenia_withheld_looo_dugong_blind_s0": 0.925753,
+    "sirenia_withheld_looo_dugong_verified_s_neg1": 0.420215,
+    "full_formula_dugong_blind_s0": 0.922289,
+    "full_formula_dugong_verified_s_neg1": 0.184675,
+    "binary_looo_n107_accuracy_blind": "106/107 (99.1%)",
+    "binary_looo_n107_accuracy_after_insilico": "107/107 (100.0%)",
+    "binary_looo_n107_brier_blind": 0.020689,
+    "binary_looo_n107_brier_after_insilico": 0.01433,
+    "threestate_n56_after_insilico": {
+      "p_absent": 0.5798,
+      "p_uniform": 0.4194,
+      "p_bipartite": 0.0008,
+      "predicted_state": "absent",
+      "accuracy": "56/56 (100.0%)"
+    }
+  },
+  "all_22_exons": [
+    {
+      "exon": 1,
+      "elephant_len": 45,
+      "elephant_splice": "CC..GT",
+      "dugong_genomic": "CM057467.1:75816627-75816671",
+      "dugong_len": 45,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "CC..GT",
+      "manatee_len": 45,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "CC..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 2,
+      "elephant_len": 142,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75818645-75818786",
+      "dugong_len": 142,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 142,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 3,
+      "elephant_len": 156,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75819575-75819730",
+      "dugong_len": 156,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 156,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 4,
+      "elephant_len": 179,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75821037-75821215",
+      "dugong_len": 179,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 179,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 5,
+      "elephant_len": 86,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75825208-75825293",
+      "dugong_len": 86,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 86,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 6,
+      "elephant_len": 173,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75825541-75825713",
+      "dugong_len": 173,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 173,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 7,
+      "elephant_len": 73,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75827537-75827609",
+      "dugong_len": 73,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 73,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 8,
+      "elephant_len": 224,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75829650-75829837",
+      "dugong_len": 188,
+      "dugong_delta_bp": -36,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 188,
+      "manatee_delta_bp": -36,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [
+        {
+          "type": "INS",
+          "exon_nt": 7,
+          "length": 6,
+          "seq": "TCTAAC",
+          "frameshift": false
+        },
+        {
+          "type": "DEL",
+          "exon_nt": 77,
+          "length": 3,
+          "seq": "GGC",
+          "frameshift": false
+        },
+        {
+          "type": "DEL",
+          "exon_nt": 132,
+          "length": 39,
+          "seq": "GCAAACCCAAAGCAATGGACAGAGGCGACAACATCAACT",
+          "frameshift": false
+        }
+      ],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 9,
+      "elephant_len": 109,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75831073-75831181",
+      "dugong_len": 109,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..AT",
+      "manatee_len": 109,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..AT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 10,
+      "elephant_len": 46,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75832116-75832161",
+      "dugong_len": 46,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 46,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 11,
+      "elephant_len": 714,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75833103-75833813",
+      "dugong_len": 711,
+      "dugong_delta_bp": -3,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 762,
+      "manatee_delta_bp": 48,
+      "manatee_splice": "AG..TA",
+      "dugong_indels": [
+        {
+          "type": "INS",
+          "exon_nt": 9,
+          "length": 1,
+          "seq": "A",
+          "frameshift": true
+        },
+        {
+          "type": "DEL",
+          "exon_nt": 395,
+          "length": 4,
+          "seq": "ATCA",
+          "frameshift": true
+        }
+      ],
+      "dugong_local_stops": [
+        {
+          "local_codon": 72,
+          "codon": "TGA",
+          "genomic_pos": 75833316
+        },
+        {
+          "local_codon": 81,
+          "codon": "TAA",
+          "genomic_pos": 75833343
+        },
+        {
+          "local_codon": 91,
+          "codon": "TGA",
+          "genomic_pos": 75833373
+        },
+        {
+          "local_codon": 123,
+          "codon": "TAG",
+          "genomic_pos": 75833469
+        },
+        {
+          "local_codon": 131,
+          "codon": "TGA",
+          "genomic_pos": 75833493
+        }
+      ]
+    },
+    {
+      "exon": 12,
+      "elephant_len": 213,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75835425-75835637",
+      "dugong_len": 213,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 213,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 13,
+      "elephant_len": 165,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75836607-75836771",
+      "dugong_len": 165,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 165,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 14,
+      "elephant_len": 175,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75838349-75838523",
+      "dugong_len": 175,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..AT",
+      "manatee_len": 175,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 15,
+      "elephant_len": 201,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75841374-75841548",
+      "dugong_len": 175,
+      "dugong_delta_bp": -26,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 175,
+      "manatee_delta_bp": -26,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [
+        {
+          "type": "DEL",
+          "exon_nt": 37,
+          "length": 26,
+          "seq": "GGGCCTGCGCAGTTACCTCCTGGATT",
+          "frameshift": true
+        }
+      ],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 16,
+      "elephant_len": 163,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75841635-75841797",
+      "dugong_len": 163,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 163,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "TG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 17,
+      "elephant_len": 93,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75842857-75842946",
+      "dugong_len": 90,
+      "dugong_delta_bp": -3,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 93,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AA..GA",
+      "dugong_indels": [
+        {
+          "type": "DEL",
+          "exon_nt": 48,
+          "length": 3,
+          "seq": "CAA",
+          "frameshift": false
+        }
+      ],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 18,
+      "elephant_len": 193,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75847011-75847203",
+      "dugong_len": 193,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 193,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GC",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 19,
+      "elephant_len": 128,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75847762-75847889",
+      "dugong_len": 128,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 128,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 20,
+      "elephant_len": 79,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75848021-75848099",
+      "dugong_len": 79,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 79,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 21,
+      "elephant_len": 130,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75850411-75850540",
+      "dugong_len": 130,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..GT",
+      "manatee_len": 130,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..GT",
+      "dugong_indels": [],
+      "dugong_local_stops": []
+    },
+    {
+      "exon": 22,
+      "elephant_len": 392,
+      "elephant_splice": "AG..GT",
+      "dugong_genomic": "CM057467.1:75851479-75851870",
+      "dugong_len": 392,
+      "dugong_delta_bp": 0,
+      "dugong_splice": "AG..AC",
+      "manatee_len": 392,
+      "manatee_delta_bp": 0,
+      "manatee_splice": "AG..AC",
+      "dugong_indels": [],
+      "dugong_local_stops": [
+        {
+          "local_codon": 47,
+          "codon": "TGA",
+          "genomic_pos": 75851619
+        }
+      ]
+    }
+  ]
+}

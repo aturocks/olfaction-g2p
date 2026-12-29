@@ -1,0 +1,4 @@
+probe,family,primary_pct,secondary_pct,density_per_mm,sem,cross_reacting_genes,source
+v2r1,V2R,81,19,5.94,0.81,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC10116579/
+ora2,V1R,47.3,52.7,0.45,0.05,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC10116579/
+taar1a,TAAR,27.5,72.5,2.76,0.24,0,https://pmc.ncbi.nlm.nih.gov/articles/PMC10116579/

@@ -1,0 +1,4813 @@
+{
+  "pipeline": "Mammalian AOB analysis",
+  "seed": 20261224,
+  "n_bootstrap": 50000,
+  "elapsed_seconds": 4803.152190923691,
+  "mammal_panel": {
+    "total_mammals": 555,
+    "in_tree_mammals": 501,
+    "in_tree_orders": 24,
+    "mammal_crown_height_myr": 188.0055,
+    "vertebrate_root_offset": 0.6791714429855347
+  },
+  "main_figure_species_checks": {
+    "n_main_figure_flagships": 20,
+    "main_figure_species": [
+      "Callithrix_jacchus",
+      "Macaca_mulatta",
+      "Papio_anubis",
+      "Carlito_syrichta",
+      "Pan_paniscus",
+      "Pan_troglodytes",
+      "Artibeus_jamaicensis",
+      "Pteropus_vampyrus",
+      "Phyllostomus_hastatus",
+      "Myotis_lucifugus",
+      "Eumetopias_jubatus",
+      "Phoca_vitulina",
+      "Homo_sapiens",
+      "Trichechus_manatus_latirostris",
+      "Ornithorhynchus_anatinus",
+      "Capreolus_pygargus",
+      "Monodelphis_domestica",
+      "Microcebus_murinus",
+      "Otolemur_garnettii",
+      "Procavia_capensis"
+    ],
+    "min_busco": 0.9075730443000793,
+    "all_in_tree": true,
+    "all_ge_090": true
+  },
+  "trpc2_missingness_audit": {
+    "Primary_InTree": {
+      "n": 107,
+      "neg_verified": 25,
+      "neg_unverified": 8,
+      "pos_verified": 44,
+      "pos_unverified": 30,
+      "odds_ratio": 2.1306818181818183,
+      "p_fisher_two_sided": 0.1280428806317028
+    },
+    "All_InTree": {
+      "n": 114,
+      "neg_verified": 30,
+      "neg_unverified": 10,
+      "pos_verified": 44,
+      "pos_unverified": 30,
+      "odds_ratio": 2.0454545454545454,
+      "p_fisher_two_sided": 0.10559744381359717
+    },
+    "ThreeState_Primary": {
+      "n": 56,
+      "neg_verified": 25,
+      "neg_unverified": 8,
+      "pos_verified": 16,
+      "pos_unverified": 7,
+      "odds_ratio": 1.3671875,
+      "p_fisher_two_sided": 0.7604643278240595
+    }
+  },
+  "explicit_mechanistic_rules": {
+    "V1R_only_Primary_InTree": {
+      "intercept": -8.075863058570382,
+      "coef_log1p_V1R": 4.298403929948596,
+      "v1r_threshold_neutral": 5.545678501746601,
+      "equation": "logit P(AOB=1) = -8.076 +4.298*log1p(V1R)"
+    },
+    "V1R_TRPC2_Primary_InTree": {
+      "intercept": -6.342802718366653,
+      "coef_log1p_V1R": 3.5481023547776536,
+      "v1r_threshold_neutral": 4.975457006811007,
+      "coef_TRPC2_signed": 3.9588520348147416,
+      "v1r_threshold_if_trpc2_intact": 0.9579432571416956,
+      "v1r_threshold_if_trpc2_pseudo": 17.236527698137852,
+      "equation": "logit P(AOB=1) = -6.343 +3.548*log1p(V1R) +3.959*TRPC2_signed"
+    },
+    "V1R_TRPC2_Pathway_Intersect": {
+      "intercept": -3.0687734768493624,
+      "coef_log1p_V1R": 1.6630241621655892,
+      "v1r_threshold_neutral": 5.329979437050919,
+      "coef_TRPC2_signed": 4.096406628813942,
+      "v1r_threshold_if_trpc2_intact": 0.0,
+      "v1r_threshold_if_trpc2_pseudo": 73.33072221418922,
+      "equation": "logit P(AOB=1) = -3.069 +1.663*log1p(V1R) +4.096*TRPC2_signed"
+    }
+  },
+  "isolated_pseudo_frac_ablation_Primary_LOOO": {
+    "n": 107,
+    "n_pos": 74,
+    "n_neg": 33,
+    "n_neg_primate": 8,
+    "n_neg_nonprimate": 25,
+    "brier": 0.03990148166027585,
+    "log_loss": 0.1494693757369558,
+    "auroc": 0.988124488124488,
+    "balanced_acc": 0.9342751842751842,
+    "accuracy": 0.9439252336448598,
+    "sensitivity": 0.9594594594594594,
+    "specificity_overall": 0.9090909090909091,
+    "specificity_primate_neg": 1.0,
+    "specificity_nonprimate_neg": 0.88,
+    "n_neg_primate_correct": 8,
+    "n_neg_nonprimate_correct": 22,
+    "ece": 0.0661210716688866
+  },
+  "phylogenetic_decoupling_tests": {
+    "binary_Primary_phylo_logit_V1R_plus_OR": {
+      "n": 107,
+      "tau2_ml": 20.0,
+      "alpha_ml": 1.0,
+      "log_marginal_lik": -15.476000623876363,
+      "terms": {
+        "intercept": {
+          "beta_std": 2.233030123193977,
+          "se_std": 3.028576064673241,
+          "z_stat": 0.7373201384112844,
+          "p_wald": 0.46092768836283593
+        },
+        "log1p_complete_V1R": {
+          "beta_std": 6.447287866696335,
+          "se_std": 2.1978960322034595,
+          "z_stat": 2.9333907392483565,
+          "p_wald": 0.003352816402009347
+        },
+        "log1p_complete_OR": {
+          "beta_std": 0.6050234017652769,
+          "se_std": 1.1701468605409933,
+          "z_stat": 0.5170491176514005,
+          "p_wald": 0.6051218716987685
+        }
+      },
+      "drop_one_laplace_log_bayes_factor": {
+        "log1p_complete_V1R": {
+          "logZ_full": -15.476000623876363,
+          "logZ_drop_profile": -34.14867946956225,
+          "two_delta_log_bayes_factor": 37.34535769137178
+        },
+        "log1p_complete_OR": {
+          "logZ_full": -15.476000623876363,
+          "logZ_drop_profile": -14.352456554016213,
+          "two_delta_log_bayes_factor": -2.247088139720301
+        }
+      }
+    },
+    "binary_Primary_phylo_logit_V1R_plus_OR_GenomeSize_BUSCO": {
+      "n": 107,
+      "tau2_ml": 8.0,
+      "alpha_ml": 1.0,
+      "log_marginal_lik": -14.417201088983955,
+      "terms": {
+        "intercept": {
+          "beta_std": 3.7481944851125895,
+          "se_std": 2.4326969294345426,
+          "z_stat": 1.540756861144977,
+          "p_wald": 0.12337597217192996
+        },
+        "log1p_complete_V1R": {
+          "beta_std": 7.889383111739365,
+          "se_std": 2.5053549965089807,
+          "z_stat": 3.1490080737989676,
+          "p_wald": 0.001638256690399309
+        },
+        "log1p_complete_OR": {
+          "beta_std": 0.9842286564520026,
+          "se_std": 1.3523856367992044,
+          "z_stat": 0.7277721898773286,
+          "p_wald": 0.4667530510659966
+        },
+        "log10_genome_size": {
+          "beta_std": -1.7717937538493516,
+          "se_std": 1.2319456813677778,
+          "z_stat": -1.438207691009723,
+          "p_wald": 0.1503751336624616
+        },
+        "busco_quality": {
+          "beta_std": -1.0055722616454847,
+          "se_std": 1.1589648187109183,
+          "z_stat": -0.8676469254381273,
+          "p_wald": 0.38558764921726885
+        }
+      },
+      "drop_one_laplace_log_bayes_factor": {
+        "log1p_complete_V1R": {
+          "logZ_full": -14.417201088983955,
+          "logZ_drop_profile": -36.93067175468536,
+          "two_delta_log_bayes_factor": 45.02694133140282
+        },
+        "log1p_complete_OR": {
+          "logZ_full": -14.417201088983955,
+          "logZ_drop_profile": -13.322586736260698,
+          "two_delta_log_bayes_factor": -2.1892287054465136
+        },
+        "log10_genome_size": {
+          "logZ_full": -14.417201088983955,
+          "logZ_drop_profile": -15.037055787273227,
+          "two_delta_log_bayes_factor": 1.2397093965785437
+        },
+        "busco_quality": {
+          "logZ_full": -14.417201088983955,
+          "logZ_drop_profile": -13.428558939368694,
+          "two_delta_log_bayes_factor": -1.9772842992305222
+        }
+      }
+    },
+    "binary_Primary_pgls_V1R_plus_OR": {
+      "n": 107,
+      "lambda_ml": 0.9989940450998746,
+      "r2_phylo": 0.37804769866452415,
+      "logLik": 21.50342378393981,
+      "terms": {
+        "intercept": {
+          "beta": -0.4783894069850292,
+          "se": 0.4166322781616264,
+          "t_stat": -1.14822934290138,
+          "p_value": 0.2535081451043267
+        },
+        "log1p_complete_V1R": {
+          "beta": 0.20177590797569972,
+          "se": 0.030088729625692475,
+          "t_stat": 6.706029482993035,
+          "p_value": 1.0663953621936118e-09
+        },
+        "log1p_complete_OR": {
+          "beta": 0.08504607341151948,
+          "se": 0.054364012955964755,
+          "t_stat": 1.5643818178103854,
+          "p_value": 0.12076579164515974
+        }
+      }
+    },
+    "zonation_n23_phylo_tests": {
+      "order_level_fisher_n9": {
+        "n_orders": 9,
+        "n_bipartite_orders": 4,
+        "n_uniform_orders": 5,
+        "table_2x2": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "p_fisher_two_sided": 0.007936507936507934
+      },
+      "pgls_log1pV2R_on_bipartite": {
+        "n": 23,
+        "lambda_ml": 0.9989940450998746,
+        "r2_phylo": 0.6898160045082278,
+        "logLik": -19.71226302339531,
+        "terms": {
+          "intercept": {
+            "beta": 0.45705682948810944,
+            "se": 0.764646894416429,
+            "t_stat": 0.5977358082869489,
+            "p_value": 0.5564078857588938
+          },
+          "is_bipartite": {
+            "beta": 3.1558123958507016,
+            "se": 0.46179007022776797,
+            "t_stat": 6.833868026426305,
+            "p_value": 9.335900932401122e-07
+          }
+        }
+      },
+      "pgls_bipartite_on_V2R_V1R_OR": {
+        "n": 23,
+        "lambda_ml": 0.9989940450998746,
+        "r2_phylo": 0.7015649082150581,
+        "logLik": 11.434745068424881,
+        "terms": {
+          "intercept": {
+            "beta": -0.014835582698699668,
+            "se": 0.8153167565985386,
+            "t_stat": -0.01819609688949972,
+            "p_value": 0.9856721408244115
+          },
+          "log1p_complete_V2R": {
+            "beta": 0.24378281837438392,
+            "se": 0.04513347251860944,
+            "t_stat": 5.401375182772993,
+            "p_value": 3.269554234007791e-05
+          },
+          "log1p_complete_V1R": {
+            "beta": -0.06277231424041285,
+            "se": 0.07261948050634337,
+            "t_stat": -0.8644004859678064,
+            "p_value": 0.39814997389580387
+          },
+          "log1p_complete_OR": {
+            "beta": 0.042974589073887515,
+            "se": 0.12474896299272173,
+            "t_stat": 0.34448854758331576,
+            "p_value": 0.734262597196407
+          }
+        }
+      },
+      "phylo_logit_bipartite_on_V2R": {
+        "n": 23,
+        "tau2_ml": 0.0,
+        "alpha_ml": 2.0,
+        "log_marginal_lik": -3.5890596524415717,
+        "terms": {
+          "intercept": {
+            "beta_std": -0.5845825058285589,
+            "se_std": 1.2673134810398274,
+            "z_stat": -0.46127695678650116,
+            "p_wald": 0.6445999151095627
+          },
+          "log1p_complete_V2R": {
+            "beta_std": 5.603506895233558,
+            "se_std": 2.5643548398660285,
+            "z_stat": 2.185152697325736,
+            "p_wald": 0.028877652488784593
+          }
+        },
+        "drop_one_laplace_log_bayes_factor": {
+          "log1p_complete_V2R": {
+            "logZ_full": -3.5890596524415717,
+            "logZ_drop_profile": -12.421662038597656,
+            "two_delta_log_bayes_factor": 17.66520477231217
+          }
+        }
+      },
+      "phylo_logit_bipartite_on_V2R_V1R_OR": {
+        "n": 23,
+        "tau2_ml": 0.0,
+        "alpha_ml": 2.0,
+        "log_marginal_lik": -5.7790414076270125,
+        "terms": {
+          "intercept": {
+            "beta_std": -0.5636389634104119,
+            "se_std": 1.4597970206469493,
+            "z_stat": -0.3861077639140678,
+            "p_wald": 0.69941686009077
+          },
+          "log1p_complete_V2R": {
+            "beta_std": 5.8951120774619,
+            "se_std": 2.6845501566875694,
+            "z_stat": 2.1959403748804607,
+            "p_wald": 0.028096211374915074
+          },
+          "log1p_complete_V1R": {
+            "beta_std": -0.3026546519294654,
+            "se_std": 1.807346053022564,
+            "z_stat": -0.16745805343880477,
+            "p_wald": 0.8670096499355601
+          },
+          "log1p_complete_OR": {
+            "beta_std": -0.4085643597889696,
+            "se_std": 1.6769271802507677,
+            "z_stat": -0.24363870095293755,
+            "p_wald": 0.807510652276931
+          }
+        },
+        "drop_one_laplace_log_bayes_factor": {
+          "log1p_complete_V2R": {
+            "logZ_full": -5.7790414076270125,
+            "logZ_drop_profile": -11.380429162495618,
+            "two_delta_log_bayes_factor": 11.202775509737211
+          },
+          "log1p_complete_V1R": {
+            "logZ_full": -5.7790414076270125,
+            "logZ_drop_profile": -4.762518226744544,
+            "two_delta_log_bayes_factor": -2.033046361764937
+          },
+          "log1p_complete_OR": {
+            "logZ_full": -5.7790414076270125,
+            "logZ_drop_profile": -4.696501260618219,
+            "two_delta_log_bayes_factor": -2.165080294017587
+          }
+        }
+      },
+      "explicit_v2r_zonation_rule": {
+        "intercept": -6.284359072698395,
+        "coef_log1p_V2R": 3.8310030585952606,
+        "v2r_threshold_neutral": 4.15720729734612,
+        "equation": "logit P(Bipartite|Present) = -6.284 +3.831*log1p(V2R)"
+      }
+    }
+  },
+  "binary_cluster_bootstraps_50k": {
+    "Primary_InTree__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.19381240512640285,
+          "ci95_lo": -0.28495369168931545,
+          "ci95_hi": -0.06789376514253533,
+          "p_a_better_than_b": 0.99978,
+          "p_two_sided": 0.00044
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.5230743839325327,
+          "ci95_lo": -0.7333713121870952,
+          "ci95_hi": -0.22146618908377483,
+          "p_a_better_than_b": 0.99938,
+          "p_two_sided": 0.00124
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.09755122986105011,
+          "ci95_lo": -0.1812350344559588,
+          "ci95_hi": 0.02295930178453486,
+          "p_a_better_than_b": 0.92346,
+          "p_two_sided": 0.15308
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.26281094320651743,
+          "ci95_lo": -0.48668990901335846,
+          "ci95_hi": 0.07578387269465349,
+          "p_a_better_than_b": 0.9221,
+          "p_two_sided": 0.1558
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.11196265414516715,
+          "ci95_lo": -0.20371625942724453,
+          "ci95_hi": 0.013721236138425684,
+          "p_a_better_than_b": 0.94828,
+          "p_two_sided": 0.10344
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.29942753240581577,
+          "ci95_lo": -0.5366808322776383,
+          "ci95_hi": 0.04675777123380229,
+          "p_a_better_than_b": 0.94836,
+          "p_two_sided": 0.10328
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.00836237859917939,
+          "ci95_lo": -0.03370108929316448,
+          "ci95_hi": 0.04459539429898273,
+          "p_a_better_than_b": 0.69952,
+          "p_two_sided": 0.60096
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.04983092500804753,
+          "ci95_lo": -0.12460537322878637,
+          "ci95_hi": 0.11455532491337635,
+          "p_a_better_than_b": 0.79872,
+          "p_two_sided": 0.40256
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.008343263926855825,
+          "ci95_lo": -0.03390153158705331,
+          "ci95_hi": 0.045359149855162845,
+          "p_a_better_than_b": 0.69734,
+          "p_two_sided": 0.60532
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.04946518259610305,
+          "ci95_lo": -0.12605156043838645,
+          "ci95_hi": 0.12042736689260067,
+          "p_a_better_than_b": 0.79116,
+          "p_two_sided": 0.41768
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.021524968963754398,
+          "ci95_lo": -0.04306926342906284,
+          "ci95_hi": -0.0005962321812882403,
+          "p_a_better_than_b": 0.97814,
+          "p_two_sided": 0.04372
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.06219948637824088,
+          "ci95_lo": -0.13034931875798134,
+          "ci95_hi": -0.0010719134819278022,
+          "p_a_better_than_b": 0.9765,
+          "p_two_sided": 0.047
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.1190761988248045,
+          "ci95_lo": -0.20976052144938653,
+          "ci95_hi": 0.00349859333453047,
+          "p_a_better_than_b": 0.96072,
+          "p_two_sided": 0.07856
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.3250104295847583,
+          "ci95_lo": -0.56596937928209,
+          "ci95_hi": 0.00966229052661761,
+          "p_a_better_than_b": 0.9646,
+          "p_two_sided": 0.0708
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.029887347562933788,
+          "ci95_lo": -0.05609615964676564,
+          "ci95_hi": 0.012650224834327704,
+          "p_a_better_than_b": 0.9257,
+          "p_two_sided": 0.1486
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.11203041138628841,
+          "ci95_lo": -0.18890610963099916,
+          "ci95_hi": 0.014983048188139942,
+          "p_a_better_than_b": 0.96116,
+          "p_two_sided": 0.07768
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.04105358501560803,
+          "ci95_lo": -0.08620570818996492,
+          "ci95_hi": 0.017189777379008037,
+          "p_a_better_than_b": 0.90542,
+          "p_two_sided": 0.18916
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.14826272450241615,
+          "ci95_lo": -0.26692449216492864,
+          "ci95_hi": 0.016837361862812813,
+          "p_a_better_than_b": 0.96266,
+          "p_two_sided": 0.07468
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.021544083636077963,
+          "ci95_lo": -0.04385985296550723,
+          "ci95_hi": -0.0002336524070099109,
+          "p_a_better_than_b": 0.97608,
+          "p_two_sided": 0.04784
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.06256522879018536,
+          "ci95_lo": -0.13605968570408472,
+          "ci95_hi": 0.0006574601483854676,
+          "p_a_better_than_b": 0.97384,
+          "p_two_sided": 0.05232
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.029887347562933788,
+          "ci95_lo": -0.05609615964676564,
+          "ci95_hi": 0.012650224834327704,
+          "p_a_better_than_b": 0.9257,
+          "p_two_sided": 0.1486
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.11203041138628841,
+          "ci95_lo": -0.18890610963099916,
+          "ci95_hi": 0.014983048188139942,
+          "p_a_better_than_b": 0.96116,
+          "p_two_sided": 0.07768
+        }
+      }
+    },
+    "Primary_InTree__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.22070383363208448,
+          "ci95_lo": -0.3416232896365198,
+          "ci95_hi": -0.11696068362229385,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.5922392055628136,
+          "ci95_lo": -0.8842069960419645,
+          "ci95_hi": -0.33735021039671315,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.12612848429940499,
+          "ci95_lo": -0.20057890127138095,
+          "ci95_hi": -0.0385309640191063,
+          "p_a_better_than_b": 0.99748,
+          "p_two_sided": 0.00504
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.33347059975273813,
+          "ci95_lo": -0.5346780454303339,
+          "ci95_hi": -0.096388571155202,
+          "p_a_better_than_b": 0.99674,
+          "p_two_sided": 0.00652
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.14064863855585466,
+          "ci95_lo": -0.2227653548733341,
+          "ci95_hi": -0.05071926973783117,
+          "p_a_better_than_b": 0.99876,
+          "p_two_sided": 0.00248
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.3641636093932104,
+          "ci95_lo": -0.5716292612373595,
+          "ci95_hi": -0.1274000633180711,
+          "p_a_better_than_b": 0.99844,
+          "p_two_sided": 0.00312
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.016410216578829108,
+          "ci95_lo": -0.051508354162937635,
+          "ci95_hi": 0.02586265783236287,
+          "p_a_better_than_b": 0.81356,
+          "p_two_sided": 0.37288
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.06625805814777683,
+          "ci95_lo": -0.158810425895699,
+          "ci95_hi": 0.06073582211154491,
+          "p_a_better_than_b": 0.88148,
+          "p_two_sided": 0.23704
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.016414696360201056,
+          "ci95_lo": -0.05151523389961475,
+          "ci95_hi": 0.025858128403377048,
+          "p_a_better_than_b": 0.81366,
+          "p_two_sided": 0.37268
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.06629895357906967,
+          "ci95_lo": -0.15882350112222793,
+          "ci95_hi": 0.06071042374398072,
+          "p_a_better_than_b": 0.88158,
+          "p_two_sided": 0.23684
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.022565751875770586,
+          "ci95_lo": -0.05108971361634337,
+          "ci95_hi": -0.0009759163521350707,
+          "p_a_better_than_b": 0.98248,
+          "p_two_sided": 0.03504
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.06648171912322758,
+          "ci95_lo": -0.1539099262936433,
+          "ci95_hi": -0.0013987680818410367,
+          "p_a_better_than_b": 0.97852,
+          "p_two_sided": 0.04296
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.14869423617517558,
+          "ci95_lo": -0.22679768716800505,
+          "ci95_hi": -0.05818283532722103,
+          "p_a_better_than_b": 0.99976,
+          "p_two_sided": 0.00048
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.3999523188759657,
+          "ci95_lo": -0.6050580469481481,
+          "ci95_hi": -0.16148638194489232,
+          "p_a_better_than_b": 0.99978,
+          "p_two_sided": 0.00044
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.03897596845459969,
+          "ci95_lo": -0.06934434542968508,
+          "ci95_hi": -0.009835895902183164,
+          "p_a_better_than_b": 0.99472,
+          "p_two_sided": 0.01056
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.1327397772710044,
+          "ci95_lo": -0.2103944825908954,
+          "ci95_hi": -0.05191442555750045,
+          "p_a_better_than_b": 0.99814,
+          "p_two_sided": 0.00372
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.03226543759542347,
+          "ci95_lo": -0.05773219896847612,
+          "ci95_hi": -0.004611801008703593,
+          "p_a_better_than_b": 0.98684,
+          "p_two_sided": 0.02632
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.13000970064869172,
+          "ci95_lo": -0.19969389564972673,
+          "ci95_hi": -0.04905774380266206,
+          "p_a_better_than_b": 0.99746,
+          "p_two_sided": 0.00508
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.02256127209439864,
+          "ci95_lo": -0.051081216285586484,
+          "ci95_hi": -0.0009646761129544738,
+          "p_a_better_than_b": 0.98244,
+          "p_two_sided": 0.03512
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.06644082369193473,
+          "ci95_lo": -0.15390447117917877,
+          "ci95_hi": -0.0013502354214116287,
+          "p_a_better_than_b": 0.97848,
+          "p_two_sided": 0.04304
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.03897596845459969,
+          "ci95_lo": -0.06934434542968508,
+          "ci95_hi": -0.009835895902183164,
+          "p_a_better_than_b": 0.99472,
+          "p_two_sided": 0.01056
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.1327397772710044,
+          "ci95_lo": -0.2103944825908954,
+          "ci95_hi": -0.05191442555750045,
+          "p_a_better_than_b": 0.99814,
+          "p_two_sided": 0.00372
+        }
+      }
+    },
+    "All_InTree__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.20042825276211557,
+          "ci95_lo": -0.27603278469634535,
+          "ci95_hi": -0.07265565973065974,
+          "p_a_better_than_b": 0.99914,
+          "p_two_sided": 0.00172
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.5046508867136354,
+          "ci95_lo": -0.6860511014268081,
+          "ci95_hi": -0.179997876116172,
+          "p_a_better_than_b": 0.99624,
+          "p_two_sided": 0.00752
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.09078686735640544,
+          "ci95_lo": -0.17459141711699555,
+          "ci95_hi": 0.017820737772353348,
+          "p_a_better_than_b": 0.91278,
+          "p_two_sided": 0.17444
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.24303507711677885,
+          "ci95_lo": -0.45356963495812214,
+          "ci95_hi": 0.03787728490364747,
+          "p_a_better_than_b": 0.93788,
+          "p_two_sided": 0.12424
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.10332779159395049,
+          "ci95_lo": -0.19447671440871803,
+          "ci95_hi": 0.010634522359955814,
+          "p_a_better_than_b": 0.94386,
+          "p_two_sided": 0.11228
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.27215230453332206,
+          "ci95_lo": -0.49475196121275733,
+          "ci95_hi": 0.02021263017287633,
+          "p_a_better_than_b": 0.95748,
+          "p_two_sided": 0.08504
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.009493553663996748,
+          "ci95_lo": -0.028240495298719463,
+          "ci95_hi": 0.032564004363017866,
+          "p_a_better_than_b": 0.74992,
+          "p_two_sided": 0.50016
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.046145509240721805,
+          "ci95_lo": -0.10688820426562835,
+          "ci95_hi": 0.08564395532700232,
+          "p_a_better_than_b": 0.82352,
+          "p_two_sided": 0.35296
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.010586892331030058,
+          "ci95_lo": -0.029162773996727013,
+          "ci95_hi": 0.03210334228220897,
+          "p_a_better_than_b": 0.76902,
+          "p_two_sided": 0.46196
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.05250350367828294,
+          "ci95_lo": -0.11274716274593222,
+          "ci95_hi": 0.08192093591094178,
+          "p_a_better_than_b": 0.8466,
+          "p_two_sided": 0.3068
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.017609306150310818,
+          "ci95_lo": -0.03428256740100493,
+          "ci95_hi": -0.0016315798108253563,
+          "p_a_better_than_b": 0.98574,
+          "p_two_sided": 0.02852
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.049962743834926465,
+          "ci95_lo": -0.09142436815543868,
+          "ci95_hi": -0.006225707333940097,
+          "p_a_better_than_b": 0.98584,
+          "p_two_sided": 0.02832
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.10839617350671626,
+          "ci95_lo": -0.19996611516279567,
+          "ci95_hi": 0.0022063061733068818,
+          "p_a_better_than_b": 0.96058,
+          "p_two_sided": 0.07884
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.29299782095170535,
+          "ci95_lo": -0.5220788114289265,
+          "ci95_hi": -0.0016280014248409723,
+          "p_a_better_than_b": 0.97732,
+          "p_two_sided": 0.04536
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.027102859814307566,
+          "ci95_lo": -0.0477904497141592,
+          "ci95_hi": 0.00585110417773342,
+          "p_a_better_than_b": 0.9546,
+          "p_two_sided": 0.0908
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.09610825307564827,
+          "ci95_lo": -0.16208888496408558,
+          "ci95_hi": 0.024773717539851057,
+          "p_a_better_than_b": 0.95194,
+          "p_two_sided": 0.09612
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.03842805120793378,
+          "ci95_lo": -0.07199493284919962,
+          "ci95_hi": 0.008713594106344797,
+          "p_a_better_than_b": 0.9481,
+          "p_two_sided": 0.1038
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.1294735069400125,
+          "ci95_lo": -0.22673856314786575,
+          "ci95_hi": 0.030470253401081226,
+          "p_a_better_than_b": 0.95106,
+          "p_two_sided": 0.09788
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.016504414106446097,
+          "ci95_lo": -0.03398730484444911,
+          "ci95_hi": 0.0001531878463849159,
+          "p_a_better_than_b": 0.9738,
+          "p_two_sided": 0.0524
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.04362236442254486,
+          "ci95_lo": -0.08892075394319648,
+          "ci95_hi": 0.0036181529721211526,
+          "p_a_better_than_b": 0.96596,
+          "p_two_sided": 0.06808
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.027091306437476155,
+          "ci95_lo": -0.04779078857611495,
+          "ci95_hi": 0.005970561792248837,
+          "p_a_better_than_b": 0.9542,
+          "p_two_sided": 0.0916
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.0961258681008278,
+          "ci95_lo": -0.1622079904330022,
+          "ci95_hi": 0.025263423688707515,
+          "p_a_better_than_b": 0.95174,
+          "p_two_sided": 0.09652
+        }
+      }
+    },
+    "All_InTree__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.22884245069649523,
+          "ci95_lo": -0.33990075741404546,
+          "ci95_hi": -0.12355214354807906,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.5776469724882207,
+          "ci95_lo": -0.8375872048064815,
+          "ci95_hi": -0.31695788410413306,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.10772359869980283,
+          "ci95_lo": -0.1795535451057345,
+          "ci95_hi": -0.030527386047208692,
+          "p_a_better_than_b": 0.99814,
+          "p_two_sided": 0.00372
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.28741167613470325,
+          "ci95_lo": -0.4755020238686381,
+          "ci95_hi": -0.08751467281819417,
+          "p_a_better_than_b": 0.99818,
+          "p_two_sided": 0.00364
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.12931219475517058,
+          "ci95_lo": -0.2111774780387843,
+          "ci95_hi": -0.04365342381555393,
+          "p_a_better_than_b": 0.99942,
+          "p_two_sided": 0.00116
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.3334975213269192,
+          "ci95_lo": -0.5377317897249263,
+          "ci95_hi": -0.1182061939666016,
+          "p_a_better_than_b": 0.99914,
+          "p_two_sided": 0.00172
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.015938110688063695,
+          "ci95_lo": -0.04694806446689697,
+          "ci95_hi": 0.018168231685423173,
+          "p_a_better_than_b": 0.84748,
+          "p_two_sided": 0.30504
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.0638298169040345,
+          "ci95_lo": -0.14940747848390576,
+          "ci95_hi": 0.036463503204055725,
+          "p_a_better_than_b": 0.91468,
+          "p_two_sided": 0.17064
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.01677946447161304,
+          "ci95_lo": -0.04775594188286894,
+          "ci95_hi": 0.01760625032344661,
+          "p_a_better_than_b": 0.85788,
+          "p_two_sided": 0.28424
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.06790287118445723,
+          "ci95_lo": -0.15344111142003578,
+          "ci95_hi": 0.03304417572985146,
+          "p_a_better_than_b": 0.92392,
+          "p_two_sided": 0.15216
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.01923073529526713,
+          "ci95_lo": -0.0414778847819027,
+          "ci95_hi": -0.002719240271452003,
+          "p_a_better_than_b": 0.99686,
+          "p_two_sided": 0.00628
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.05481103823949762,
+          "ci95_lo": -0.11369295641845759,
+          "ci95_hi": -0.01086817974695807,
+          "p_a_better_than_b": 0.9977,
+          "p_two_sided": 0.0046
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.12695433399506995,
+          "ci95_lo": -0.20276690651562693,
+          "ci95_hi": -0.046351784454958855,
+          "p_a_better_than_b": 0.99988,
+          "p_two_sided": 0.00024
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.3422227143742009,
+          "ci95_lo": -0.5373671174233897,
+          "ci95_hi": -0.13265730724850364,
+          "p_a_better_than_b": 0.9998,
+          "p_two_sided": 0.0004
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.035168845983330824,
+          "ci95_lo": -0.06278890029693124,
+          "ci95_hi": -0.012040176708707023,
+          "p_a_better_than_b": 0.998,
+          "p_two_sided": 0.004
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.11864085514353212,
+          "ci95_lo": -0.1965028946250524,
+          "ci95_hi": -0.04042228119989025,
+          "p_a_better_than_b": 0.9964,
+          "p_two_sided": 0.0072
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.03744287508527287,
+          "ci95_lo": -0.0628465992711343,
+          "ci95_hi": -0.011197973607439744,
+          "p_a_better_than_b": 0.99568,
+          "p_two_sided": 0.00864
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.13002136410705545,
+          "ci95_lo": -0.20435141607687216,
+          "ci95_hi": -0.04034597881118804,
+          "p_a_better_than_b": 0.99444,
+          "p_two_sided": 0.01112
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.01839874163523799,
+          "ci95_lo": -0.040926547757473695,
+          "ci95_hi": -0.0017677302456514114,
+          "p_a_better_than_b": 0.98934,
+          "p_two_sided": 0.02132
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.050844598264290164,
+          "ci95_lo": -0.11125755148602401,
+          "ci95_hi": -0.005095144757377529,
+          "p_a_better_than_b": 0.98852,
+          "p_two_sided": 0.02296
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.03517820610685103,
+          "ci95_lo": -0.0628010187605444,
+          "ci95_hi": -0.01197375470919918,
+          "p_a_better_than_b": 0.99792,
+          "p_two_sided": 0.00416
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.1187474694487474,
+          "ci95_lo": -0.19673864199189772,
+          "ci95_hi": -0.040446699307241325,
+          "p_a_better_than_b": 0.99642,
+          "p_two_sided": 0.00716
+        }
+      }
+    },
+    "MOB_Retained_With_Elephant__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.1818739714487168,
+          "ci95_lo": -0.2715420398054848,
+          "ci95_hi": -0.05458679335761255,
+          "p_a_better_than_b": 0.99888,
+          "p_two_sided": 0.00224
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.46472514429790557,
+          "ci95_lo": -0.6784716576754828,
+          "ci95_hi": -0.13000814397278507,
+          "p_a_better_than_b": 0.995,
+          "p_two_sided": 0.01
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.09657932143906972,
+          "ci95_lo": -0.17746783788657627,
+          "ci95_hi": 0.01742667538293584,
+          "p_a_better_than_b": 0.92076,
+          "p_two_sided": 0.15848
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.2597440481767429,
+          "ci95_lo": -0.4585172153522484,
+          "ci95_hi": 0.024292260053880195,
+          "p_a_better_than_b": 0.95358,
+          "p_two_sided": 0.09284
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.10911614051370946,
+          "ci95_lo": -0.1966257643756579,
+          "ci95_hi": 0.009029967335465376,
+          "p_a_better_than_b": 0.95162,
+          "p_two_sided": 0.09676
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.2899696597812713,
+          "ci95_lo": -0.5004057990767137,
+          "ci95_hi": 0.0010674879321087706,
+          "p_a_better_than_b": 0.97424,
+          "p_two_sided": 0.05152
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.011626550840816256,
+          "ci95_lo": -0.03454584062729753,
+          "ci95_hi": 0.03395735715763265,
+          "p_a_better_than_b": 0.7537,
+          "p_two_sided": 0.4926
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.04943815628749201,
+          "ci95_lo": -0.11954290645664273,
+          "ci95_hi": 0.08628889720607182,
+          "p_a_better_than_b": 0.8219,
+          "p_two_sided": 0.3562
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.012872211770213943,
+          "ci95_lo": -0.0357215393134783,
+          "ci95_hi": 0.03307575811937229,
+          "p_a_better_than_b": 0.7739,
+          "p_two_sided": 0.4522
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.05690043826636787,
+          "ci95_lo": -0.1241941332491198,
+          "ci95_hi": 0.08019638607799834,
+          "p_a_better_than_b": 0.84998,
+          "p_two_sided": 0.30004
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.01939430262603125,
+          "ci95_lo": -0.0359921917428598,
+          "ci95_hi": -0.0013580174444657116,
+          "p_a_better_than_b": 0.9828,
+          "p_two_sided": 0.0344
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.05549776821444746,
+          "ci95_lo": -0.09769961699990953,
+          "ci95_hi": -0.0030228540796626946,
+          "p_a_better_than_b": 0.97952,
+          "p_two_sided": 0.04096
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.11597362406510098,
+          "ci95_lo": -0.2036630138518762,
+          "ci95_hi": 0.000500451161964202,
+          "p_a_better_than_b": 0.97246,
+          "p_two_sided": 0.05508
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.3152418163911904,
+          "ci95_lo": -0.5311177452315153,
+          "ci95_hi": -0.016070587695278193,
+          "p_a_better_than_b": 0.99142,
+          "p_two_sided": 0.01716
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.031020853466847506,
+          "ci95_lo": -0.05544789065950801,
+          "ci95_hi": 0.006335220856537758,
+          "p_a_better_than_b": 0.9504,
+          "p_two_sided": 0.0992
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.10493592450193948,
+          "ci95_lo": -0.1803585210691216,
+          "ci95_hi": 0.025057803763991155,
+          "p_a_better_than_b": 0.95194,
+          "p_two_sided": 0.09612
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.03821020629753967,
+          "ci95_lo": -0.07749783194104055,
+          "ci95_hi": 0.012466410223673861,
+          "p_a_better_than_b": 0.92766,
+          "p_two_sided": 0.14468
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.12694404689305624,
+          "ci95_lo": -0.23743389041097684,
+          "ci95_hi": 0.04050312303230541,
+          "p_a_better_than_b": 0.9374,
+          "p_two_sided": 0.1252
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.018139089683957027,
+          "ci95_lo": -0.035128590770953504,
+          "ci95_hi": -0.00027652282406983886,
+          "p_a_better_than_b": 0.97618,
+          "p_two_sided": 0.04764
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.04810479376066801,
+          "ci95_lo": -0.09179649754565461,
+          "ci95_hi": 0.0032120123017810235,
+          "p_a_better_than_b": 0.96924,
+          "p_two_sided": 0.06152
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.03101130145417097,
+          "ci95_lo": -0.05542969869441472,
+          "ci95_hi": 0.006477767480050693,
+          "p_a_better_than_b": 0.9499,
+          "p_two_sided": 0.1002
+        },
+        "log_loss": {
+          "n_clusters": 20,
+          "n_boot": 50000,
+          "delta_point": -0.10500523202703588,
+          "ci95_lo": -0.1804862982372832,
+          "ci95_hi": 0.025221915449763113,
+          "p_a_better_than_b": 0.95164,
+          "p_two_sided": 0.09672
+        }
+      }
+    },
+    "MOB_Retained_With_Elephant__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.22475210095777862,
+          "ci95_lo": -0.33819627904975774,
+          "ci95_hi": -0.12496073222617057,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.5708344155489601,
+          "ci95_lo": -0.8406478993817212,
+          "ci95_hi": -0.31796611616568066,
+          "p_a_better_than_b": 0.99996,
+          "p_two_sided": 8e-05
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.14096861514534856,
+          "ci95_lo": -0.22604249821414438,
+          "ci95_hi": -0.04533412159013777,
+          "p_a_better_than_b": 0.99876,
+          "p_two_sided": 0.00248
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.3667731802210572,
+          "ci95_lo": -0.5717100926104359,
+          "ci95_hi": -0.13275769948046354,
+          "p_a_better_than_b": 0.99888,
+          "p_two_sided": 0.00224
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.1548001633848879,
+          "ci95_lo": -0.2446191000090834,
+          "ci95_hi": -0.05724304069657011,
+          "p_a_better_than_b": 0.99954,
+          "p_two_sided": 0.00092
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.4013090805988324,
+          "ci95_lo": -0.6144678893697239,
+          "ci95_hi": -0.16512558125730845,
+          "p_a_better_than_b": 0.99964,
+          "p_two_sided": 0.00072
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.023018096355471883,
+          "ci95_lo": -0.05463995632435525,
+          "ci95_hi": 0.011461398912224217,
+          "p_a_better_than_b": 0.91854,
+          "p_two_sided": 0.16292
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.08238907459695899,
+          "ci95_lo": -0.16728496914288876,
+          "ci95_hi": 0.018062997016611834,
+          "p_a_better_than_b": 0.9532,
+          "p_two_sided": 0.0936
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.023617547453952947,
+          "ci95_lo": -0.05530940819081525,
+          "ci95_hi": 0.010927975249985495,
+          "p_a_better_than_b": 0.92318,
+          "p_two_sided": 0.15364
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.0846155022396031,
+          "ci95_lo": -0.16959821507537814,
+          "ci95_hi": 0.01568450939443894,
+          "p_a_better_than_b": 0.95706,
+          "p_two_sided": 0.08588
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.0203537381304999,
+          "ci95_lo": -0.044190816170811546,
+          "ci95_hi": -0.001996925131923885,
+          "p_a_better_than_b": 0.9924,
+          "p_two_sided": 0.0152
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.05388613955846988,
+          "ci95_lo": -0.11723452641087279,
+          "ci95_hi": -0.0053434129182151555,
+          "p_a_better_than_b": 0.98844,
+          "p_two_sided": 0.02312
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.16132235327584846,
+          "ci95_lo": -0.2566055008996831,
+          "ci95_hi": -0.05971432652515193,
+          "p_a_better_than_b": 0.99988,
+          "p_two_sided": 0.00024
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.4206593197795271,
+          "ci95_lo": -0.6492326619998476,
+          "ci95_hi": -0.1697674851523237,
+          "p_a_better_than_b": 0.9999,
+          "p_two_sided": 0.0002
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.04337183448597178,
+          "ci95_lo": -0.07410842617108673,
+          "ci95_hi": -0.017740405332391032,
+          "p_a_better_than_b": 0.99924,
+          "p_two_sided": 0.00152
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.13627521415542887,
+          "ci95_lo": -0.21844618439123778,
+          "ci95_hi": -0.05421920228951952,
+          "p_a_better_than_b": 0.99804,
+          "p_two_sided": 0.00392
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.03383748855078298,
+          "ci95_lo": -0.060545452957843776,
+          "ci95_hi": -0.00778305574458223,
+          "p_a_better_than_b": 0.99248,
+          "p_two_sided": 0.01504
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.11786521444673564,
+          "ci95_lo": -0.19289563732333695,
+          "ci95_hi": -0.0293451450752694,
+          "p_a_better_than_b": 0.99178,
+          "p_two_sided": 0.01644
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.01980246694443965,
+          "ci95_lo": -0.043670281138578446,
+          "ci95_hi": -0.0014388289541515816,
+          "p_a_better_than_b": 0.98714,
+          "p_two_sided": 0.02572
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.051843841507439675,
+          "ci95_lo": -0.11569971491742559,
+          "ci95_hi": -0.002528276204588031,
+          "p_a_better_than_b": 0.98186,
+          "p_two_sided": 0.03628
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.043420014398392597,
+          "ci95_lo": -0.07421441292955035,
+          "ci95_hi": -0.01773638666761062,
+          "p_a_better_than_b": 0.9992,
+          "p_two_sided": 0.0016
+        },
+        "log_loss": {
+          "n_clusters": 27,
+          "n_boot": 50000,
+          "delta_point": -0.13645934374704277,
+          "ci95_lo": -0.21884158395798625,
+          "ci95_hi": -0.054214633983749025,
+          "p_a_better_than_b": 0.99802,
+          "p_two_sided": 0.00396
+        }
+      }
+    },
+    "BUSCO85__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.19646782785667297,
+          "ci95_lo": -0.2956310131526103,
+          "ci95_hi": -0.067305014721062,
+          "p_a_better_than_b": 0.99968,
+          "p_two_sided": 0.00064
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.5267620374009617,
+          "ci95_lo": -0.7644185126152707,
+          "ci95_hi": -0.20798399911632742,
+          "p_a_better_than_b": 0.99914,
+          "p_two_sided": 0.00172
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.0956243546116913,
+          "ci95_lo": -0.18358001119536319,
+          "ci95_hi": 0.02824172747343608,
+          "p_a_better_than_b": 0.91718,
+          "p_two_sided": 0.16564
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.25658206896843994,
+          "ci95_lo": -0.4997603428031577,
+          "ci95_hi": 0.09045850801011793,
+          "p_a_better_than_b": 0.9175,
+          "p_two_sided": 0.165
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.1083534496901841,
+          "ci95_lo": -0.20443231775216686,
+          "ci95_hi": 0.018338593303371994,
+          "p_a_better_than_b": 0.9393,
+          "p_two_sided": 0.1214
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.2887788960749199,
+          "ci95_lo": -0.5478421603669812,
+          "ci95_hi": 0.06093436270107282,
+          "p_a_better_than_b": 0.94104,
+          "p_two_sided": 0.11792
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.01417976508194687,
+          "ci95_lo": -0.043704355171070255,
+          "ci95_hi": 0.04645710951643778,
+          "p_a_better_than_b": 0.74064,
+          "p_two_sided": 0.51872
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.06706354963970748,
+          "ci95_lo": -0.15964299264313886,
+          "ci95_hi": 0.12284405033506555,
+          "p_a_better_than_b": 0.82202,
+          "p_two_sided": 0.35596
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.013950806275457923,
+          "ci95_lo": -0.04413127293515616,
+          "ci95_hi": 0.04841980925135068,
+          "p_a_better_than_b": 0.73346,
+          "p_two_sided": 0.53308
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.06535326337559313,
+          "ci95_lo": -0.162704927917498,
+          "ci95_hi": 0.13706155888477375,
+          "p_a_better_than_b": 0.80508,
+          "p_two_sided": 0.38984
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.013586058193674828,
+          "ci95_lo": -0.039987647237957884,
+          "ci95_hi": 0.001652812869789334,
+          "p_a_better_than_b": 0.95568,
+          "p_two_sided": 0.08864
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.04048454544559142,
+          "ci95_lo": -0.12714814716525344,
+          "ci95_hi": 0.010850148951525489,
+          "p_a_better_than_b": 0.93204,
+          "p_two_sided": 0.13592
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.10921041280536614,
+          "ci95_lo": -0.19671142996483934,
+          "ci95_hi": 0.006845737675471652,
+          "p_a_better_than_b": 0.94556,
+          "p_two_sided": 0.10888
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.29706661441403137,
+          "ci95_lo": -0.5411893395727313,
+          "ci95_hi": 0.02204723857207902,
+          "p_a_better_than_b": 0.94982,
+          "p_two_sided": 0.10036
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.027765823275621698,
+          "ci95_lo": -0.053299102381564885,
+          "ci95_hi": 0.014117561703096262,
+          "p_a_better_than_b": 0.918,
+          "p_two_sided": 0.164
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.1075480950852989,
+          "ci95_lo": -0.18763791061903612,
+          "ci95_hi": 0.01707347176328656,
+          "p_a_better_than_b": 0.9594,
+          "p_two_sided": 0.0812
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.036373479217463936,
+          "ci95_lo": -0.08080555659274849,
+          "ci95_hi": 0.019993130650190694,
+          "p_a_better_than_b": 0.89004,
+          "p_two_sided": 0.21992
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.13650235709207553,
+          "ci95_lo": -0.259412787386918,
+          "ci95_hi": 0.02187038436507928,
+          "p_a_better_than_b": 0.9558,
+          "p_two_sided": 0.0884
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.013815017000163774,
+          "ci95_lo": -0.04196201921995355,
+          "ci95_hi": 0.001904522615692128,
+          "p_a_better_than_b": 0.95114,
+          "p_two_sided": 0.09772
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.04219483170970577,
+          "ci95_lo": -0.14105945737382386,
+          "ci95_hi": 0.012874286575572248,
+          "p_a_better_than_b": 0.92072,
+          "p_two_sided": 0.15856
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.027765823275621698,
+          "ci95_lo": -0.053299102381564885,
+          "ci95_hi": 0.01411756170309626,
+          "p_a_better_than_b": 0.918,
+          "p_two_sided": 0.164
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.1075480950852989,
+          "ci95_lo": -0.18763791061903612,
+          "ci95_hi": 0.017073471763286555,
+          "p_a_better_than_b": 0.9594,
+          "p_two_sided": 0.0812
+        }
+      }
+    },
+    "BUSCO85__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.22526609493421923,
+          "ci95_lo": -0.35605262353651984,
+          "ci95_hi": -0.11526361872403736,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.6053931765437857,
+          "ci95_lo": -0.9137694442201028,
+          "ci95_hi": -0.3373005351717334,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.1338879681823389,
+          "ci95_lo": -0.23205198693644882,
+          "ci95_hi": -0.026575271776245232,
+          "p_a_better_than_b": 0.99282,
+          "p_two_sided": 0.01436
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.3537539028696494,
+          "ci95_lo": -0.6101284130669848,
+          "ci95_hi": -0.06710781140102313,
+          "p_a_better_than_b": 0.99238,
+          "p_two_sided": 0.01524
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.1485873710591164,
+          "ci95_lo": -0.2528023213566566,
+          "ci95_hi": -0.03782752404789801,
+          "p_a_better_than_b": 0.99686,
+          "p_two_sided": 0.00628
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.3925178039166553,
+          "ci95_lo": -0.6545549192876752,
+          "ci95_hi": -0.10330004118018873,
+          "p_a_better_than_b": 0.9962,
+          "p_two_sided": 0.0076
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.025919153989798313,
+          "ci95_lo": -0.06114694513849253,
+          "ci95_hi": 0.020785942842866847,
+          "p_a_better_than_b": 0.89174,
+          "p_two_sided": 0.21652
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.09518424522553365,
+          "ci95_lo": -0.19017727849431304,
+          "ci95_hi": 0.046470859656389266,
+          "p_a_better_than_b": 0.92804,
+          "p_two_sided": 0.14392
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.025919153989798313,
+          "ci95_lo": -0.06114694513849253,
+          "ci95_hi": 0.020785942842866847,
+          "p_a_better_than_b": 0.89174,
+          "p_two_sided": 0.21652
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.09518424522553368,
+          "ci95_lo": -0.19017727849431304,
+          "ci95_hi": 0.046470859656389266,
+          "p_a_better_than_b": 0.92804,
+          "p_two_sided": 0.14392
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.014041874346989208,
+          "ci95_lo": -0.037577040975754185,
+          "ci95_hi": 0.0014232204178964418,
+          "p_a_better_than_b": 0.95782,
+          "p_two_sided": 0.08436
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.039399892927301366,
+          "ci95_lo": -0.11639346612875558,
+          "ci95_hi": 0.010252352952555083,
+          "p_a_better_than_b": 0.92374,
+          "p_two_sided": 0.15252
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.1479298425293281,
+          "ci95_lo": -0.24667159849328957,
+          "ci95_hi": -0.04443013250467425,
+          "p_a_better_than_b": 0.99918,
+          "p_two_sided": 0.00164
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.39315379579695076,
+          "ci95_lo": -0.6467643108802841,
+          "ci95_hi": -0.12143840288714845,
+          "p_a_better_than_b": 0.99902,
+          "p_two_sided": 0.00196
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.039961028336787524,
+          "ci95_lo": -0.07169266692464904,
+          "ci95_hi": -0.008254011353225623,
+          "p_a_better_than_b": 0.99176,
+          "p_two_sided": 0.01648
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.13458413815283501,
+          "ci95_lo": -0.21492025175851567,
+          "ci95_hi": -0.0468665081591286,
+          "p_a_better_than_b": 0.99686,
+          "p_two_sided": 0.00628
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.030998899649818116,
+          "ci95_lo": -0.05644889929535512,
+          "ci95_hi": -0.0006211888998834204,
+          "p_a_better_than_b": 0.97694,
+          "p_two_sided": 0.04612
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.125715128135397,
+          "ci95_lo": -0.19692557055765766,
+          "ci95_hi": -0.038248904091600665,
+          "p_a_better_than_b": 0.99476,
+          "p_two_sided": 0.01048
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.014041874346989208,
+          "ci95_lo": -0.03757704097575418,
+          "ci95_hi": 0.0014232204178964431,
+          "p_a_better_than_b": 0.95782,
+          "p_two_sided": 0.08436
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.03939989292730134,
+          "ci95_lo": -0.11639346612875558,
+          "ci95_hi": 0.010252352952555086,
+          "p_a_better_than_b": 0.92374,
+          "p_two_sided": 0.15252
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.039961028336787524,
+          "ci95_lo": -0.07169266692464904,
+          "ci95_hi": -0.008254011353225623,
+          "p_a_better_than_b": 0.99176,
+          "p_two_sided": 0.01648
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.13458413815283501,
+          "ci95_lo": -0.21492025175851567,
+          "ci95_hi": -0.0468665081591286,
+          "p_a_better_than_b": 0.99686,
+          "p_two_sided": 0.00628
+        }
+      }
+    },
+    "BUSCO90__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.18960779527723132,
+          "ci95_lo": -0.3042854734236471,
+          "ci95_hi": -0.05853882359016225,
+          "p_a_better_than_b": 0.99962,
+          "p_two_sided": 0.00076
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.5108622678205748,
+          "ci95_lo": -0.7862749291551004,
+          "ci95_hi": -0.1925271791110812,
+          "p_a_better_than_b": 0.99926,
+          "p_two_sided": 0.00148
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.0906260369523664,
+          "ci95_lo": -0.18009460567797128,
+          "ci95_hi": 0.0307839840031487,
+          "p_a_better_than_b": 0.91592,
+          "p_two_sided": 0.16816
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.2519480935366897,
+          "ci95_lo": -0.49876034100703726,
+          "ci95_hi": 0.08077299996970909,
+          "p_a_better_than_b": 0.92306,
+          "p_two_sided": 0.15388
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.10390879032873052,
+          "ci95_lo": -0.20307246824925507,
+          "ci95_hi": 0.021066250929368733,
+          "p_a_better_than_b": 0.93432,
+          "p_two_sided": 0.13136
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.28416412583472517,
+          "ci95_lo": -0.5513184319731461,
+          "ci95_hi": 0.053668641571904326,
+          "p_a_better_than_b": 0.94672,
+          "p_two_sided": 0.10656
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": 0.0017746094831024364,
+          "ci95_lo": -0.02922875458905259,
+          "ci95_hi": 0.06354167964476633,
+          "p_a_better_than_b": 0.48854,
+          "p_two_sided": 0.97708
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.03204394597305138,
+          "ci95_lo": -0.13054563723341475,
+          "ci95_hi": 0.1540761541308378,
+          "p_a_better_than_b": 0.69614,
+          "p_two_sided": 0.60772
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": 0.001668841675658568,
+          "ci95_lo": -0.029483548540164863,
+          "ci95_hi": 0.0635182756754475,
+          "p_a_better_than_b": 0.49046,
+          "p_two_sided": 0.98092
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.0330732686143487,
+          "ci95_lo": -0.13301183757927992,
+          "ci95_hi": 0.15384052039610963,
+          "p_a_better_than_b": 0.69936,
+          "p_two_sided": 0.60128
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.017851336875241368,
+          "ci95_lo": -0.04509844779905225,
+          "ci95_hi": 0.0010402718860117541,
+          "p_a_better_than_b": 0.96938,
+          "p_two_sided": 0.06124
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.04956768331623165,
+          "ci95_lo": -0.13256035047271147,
+          "ci95_hi": 0.006647503953351713,
+          "p_a_better_than_b": 0.95432,
+          "p_two_sided": 0.09136
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.10847737382760776,
+          "ci95_lo": -0.19300327194591885,
+          "ci95_hi": 0.0030069368296762786,
+          "p_a_better_than_b": 0.9635,
+          "p_two_sided": 0.073
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.30151577685292136,
+          "ci95_lo": -0.5347940176790211,
+          "ci95_hi": 0.001533350212685106,
+          "p_a_better_than_b": 0.97346,
+          "p_two_sided": 0.05308
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.01607672739213893,
+          "ci95_lo": -0.03688138993072235,
+          "ci95_hi": 0.022884215682824206,
+          "p_a_better_than_b": 0.83512,
+          "p_two_sided": 0.32976
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.08161162928928303,
+          "ci95_lo": -0.14831406597148392,
+          "ci95_hi": 0.03458755818420384,
+          "p_a_better_than_b": 0.936,
+          "p_two_sided": 0.128
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.028231787764516604,
+          "ci95_lo": -0.06922089424721972,
+          "ci95_hi": 0.025569836904275847,
+          "p_a_better_than_b": 0.8677,
+          "p_two_sided": 0.2646
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.11838598528371219,
+          "ci95_lo": -0.23157421880395732,
+          "ci95_hi": 0.033021121305507536,
+          "p_a_better_than_b": 0.94392,
+          "p_two_sided": 0.11216
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.0177455690677975,
+          "ci95_lo": -0.045055919890764476,
+          "ci95_hi": 0.0012249417326339245,
+          "p_a_better_than_b": 0.96732,
+          "p_two_sided": 0.06536
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.04853836067493433,
+          "ci95_lo": -0.13205060951547906,
+          "ci95_hi": 0.008286104658768492,
+          "p_a_better_than_b": 0.94908,
+          "p_two_sided": 0.10184
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.01607672739213893,
+          "ci95_lo": -0.03688138993072235,
+          "ci95_hi": 0.022884215682824206,
+          "p_a_better_than_b": 0.83512,
+          "p_two_sided": 0.32976
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.08161162928928303,
+          "ci95_lo": -0.14831406597148392,
+          "ci95_hi": 0.03458755818420384,
+          "p_a_better_than_b": 0.936,
+          "p_two_sided": 0.128
+        }
+      }
+    },
+    "BUSCO90__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.22032198142307163,
+          "ci95_lo": -0.3583330032819688,
+          "ci95_hi": -0.10185389214295285,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.6012174386260105,
+          "ci95_lo": -0.9377160001462815,
+          "ci95_hi": -0.31080810604151016,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.12898707934251913,
+          "ci95_lo": -0.22967505943230918,
+          "ci95_hi": -0.01672850635715618,
+          "p_a_better_than_b": 0.98884,
+          "p_two_sided": 0.02232
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.352539710862917,
+          "ci95_lo": -0.6214963052801102,
+          "ci95_hi": -0.05396001915279654,
+          "p_a_better_than_b": 0.99034,
+          "p_two_sided": 0.01932
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.14432593753592965,
+          "ci95_lo": -0.25070888294326477,
+          "ci95_hi": -0.027723509404522912,
+          "p_a_better_than_b": 0.99376,
+          "p_two_sided": 0.01248
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.38756254886418007,
+          "ci95_lo": -0.6605121569563818,
+          "ci95_hi": -0.08333287565318352,
+          "p_a_better_than_b": 0.99422,
+          "p_two_sided": 0.01156
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.009538521028871406,
+          "ci95_lo": -0.04405423095616992,
+          "ci95_hi": 0.040026524338290695,
+          "p_a_better_than_b": 0.69762,
+          "p_two_sided": 0.60476
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.05639472520972333,
+          "ci95_lo": -0.15288633001892804,
+          "ci95_hi": 0.09080171315918115,
+          "p_a_better_than_b": 0.82396,
+          "p_two_sided": 0.35208
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.010068437690585949,
+          "ci95_lo": -0.045069431306647534,
+          "ci95_hi": 0.039798325527916914,
+          "p_a_better_than_b": 0.70326,
+          "p_two_sided": 0.59348
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.058714959700755104,
+          "ci95_lo": -0.15692190517459634,
+          "ci95_hi": 0.08984567562083988,
+          "p_a_better_than_b": 0.82882,
+          "p_two_sided": 0.34236
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.019489535973414202,
+          "ci95_lo": -0.044500077724019906,
+          "ci95_hi": -0.000871517870572094,
+          "p_a_better_than_b": 0.9818,
+          "p_two_sided": 0.0364
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.052936510296606565,
+          "ci95_lo": -0.1290452459345504,
+          "ci95_hi": 0.00042986411681696345,
+          "p_a_better_than_b": 0.9737,
+          "p_two_sided": 0.0526
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.14847661531593334,
+          "ci95_lo": -0.24994369080537507,
+          "ci95_hi": -0.03791664742336156,
+          "p_a_better_than_b": 0.99916,
+          "p_two_sided": 0.00168
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.4054762211595236,
+          "ci95_lo": -0.6730708821270831,
+          "ci95_hi": -0.1154884654551517,
+          "p_a_better_than_b": 0.9994,
+          "p_two_sided": 0.0012
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.02902805700228561,
+          "ci95_lo": -0.057166377460039206,
+          "ci95_hi": 0.002914793801497365,
+          "p_a_better_than_b": 0.96452,
+          "p_two_sided": 0.07096
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.1093312355063299,
+          "ci95_lo": -0.18395891883239926,
+          "ci95_hi": -0.020083523616447028,
+          "p_a_better_than_b": 0.98902,
+          "p_two_sided": 0.02196
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.025469301468103767,
+          "ci95_lo": -0.05063738720494335,
+          "ci95_hi": 0.00696180637229165,
+          "p_a_better_than_b": 0.9474,
+          "p_two_sided": 0.1052
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.11375837777028569,
+          "ci95_lo": -0.1866062791512944,
+          "ci95_hi": -0.020760415236380905,
+          "p_a_better_than_b": 0.9884,
+          "p_two_sided": 0.0232
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.01895961931169966,
+          "ci95_lo": -0.04418254880695601,
+          "ci95_hi": -0.0002394167624264879,
+          "p_a_better_than_b": 0.97728,
+          "p_two_sided": 0.04544
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.05061627580557479,
+          "ci95_lo": -0.12780432320212057,
+          "ci95_hi": 0.002388195268876143,
+          "p_a_better_than_b": 0.96708,
+          "p_two_sided": 0.06584
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.02902805700228561,
+          "ci95_lo": -0.057166377460039206,
+          "ci95_hi": 0.002914793801497365,
+          "p_a_better_than_b": 0.96452,
+          "p_two_sided": 0.07096
+        },
+        "log_loss": {
+          "n_clusters": 23,
+          "n_boot": 50000,
+          "delta_point": -0.1093312355063299,
+          "ci95_lo": -0.18395891883239926,
+          "ci95_hi": -0.020083523616447028,
+          "p_a_better_than_b": 0.98902,
+          "p_two_sided": 0.02196
+        }
+      }
+    },
+    "GenomeSize_BUSCO_Ctrl__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.21030434797828435,
+          "ci95_lo": -0.3019519188683509,
+          "ci95_hi": -0.07515924459469957,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.575093520523835,
+          "ci95_lo": -0.7790059471484977,
+          "ci95_hi": -0.2650131583957939,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.15482541291351126,
+          "ci95_lo": -0.2969997289203637,
+          "ci95_hi": 0.005315007427284994,
+          "p_a_better_than_b": 0.96156,
+          "p_two_sided": 0.07688
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.4572043266833832,
+          "ci95_lo": -0.8610413865054566,
+          "ci95_hi": -0.010163005463706807,
+          "p_a_better_than_b": 0.98136,
+          "p_two_sided": 0.03728
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.1687771385954316,
+          "ci95_lo": -0.31625360454611123,
+          "ci95_hi": -0.007516856148032349,
+          "p_a_better_than_b": 0.98834,
+          "p_two_sided": 0.02332
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.5182197958082018,
+          "ci95_lo": -0.9515407265566344,
+          "ci95_hi": -0.061787352715941976,
+          "p_a_better_than_b": 0.99618,
+          "p_two_sided": 0.00764
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.021950108800893486,
+          "ci95_lo": -0.04686826575517074,
+          "ci95_hi": 0.028478391472176755,
+          "p_a_better_than_b": 0.85214,
+          "p_two_sided": 0.29572
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.0926200983982172,
+          "ci95_lo": -0.1575765876510105,
+          "ci95_hi": 0.043054932523578865,
+          "p_a_better_than_b": 0.93426,
+          "p_two_sided": 0.13148
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.021502700593378235,
+          "ci95_lo": -0.04683064279627982,
+          "ci95_hi": 0.03035683410443417,
+          "p_a_better_than_b": 0.84178,
+          "p_two_sided": 0.31644
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.09058555965943785,
+          "ci95_lo": -0.1574928764479525,
+          "ci95_hi": 0.052042287228648454,
+          "p_a_better_than_b": 0.92388,
+          "p_two_sided": 0.15224
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.008995226254327214,
+          "ci95_lo": -0.025651431923060845,
+          "ci95_hi": 0.0026791700909821236,
+          "p_a_better_than_b": 0.93458,
+          "p_two_sided": 0.13084
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.017164115094243274,
+          "ci95_lo": -0.05824325810277833,
+          "ci95_hi": 0.016439851235882975,
+          "p_a_better_than_b": 0.8535,
+          "p_two_sided": 0.293
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.16382063916783848,
+          "ci95_lo": -0.3088609187773655,
+          "ci95_hi": -0.005174050343928965,
+          "p_a_better_than_b": 0.99106,
+          "p_two_sided": 0.01788
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.47436844177762644,
+          "ci95_lo": -0.8843555430469255,
+          "ci95_hi": -0.029417441322028746,
+          "p_a_better_than_b": 0.99418,
+          "p_two_sided": 0.01164
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.0309453350552207,
+          "ci95_lo": -0.056038043650216765,
+          "ci95_hi": 0.010154188677580734,
+          "p_a_better_than_b": 0.93574,
+          "p_two_sided": 0.12852
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.10978421349246047,
+          "ci95_lo": -0.17595853224011382,
+          "ci95_hi": 0.005665504011258416,
+          "p_a_better_than_b": 0.97038,
+          "p_two_sided": 0.05924
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.041774557175778736,
+          "ci95_lo": -0.08616918706800619,
+          "ci95_hi": 0.015438299417991842,
+          "p_a_better_than_b": 0.91544,
+          "p_two_sided": 0.16912
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.1442277813113848,
+          "ci95_lo": -0.25145299609027616,
+          "ci95_hi": 0.008794933610927091,
+          "p_a_better_than_b": 0.96864,
+          "p_two_sided": 0.06272
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.009442634461842465,
+          "ci95_lo": -0.027609663093906688,
+          "ci95_hi": 0.002674179776471823,
+          "p_a_better_than_b": 0.93512,
+          "p_two_sided": 0.12976
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.01919865383302262,
+          "ci95_lo": -0.06637223679594258,
+          "ci95_hi": 0.016268736941915732,
+          "p_a_better_than_b": 0.86198,
+          "p_two_sided": 0.27604
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.0309453350552207,
+          "ci95_lo": -0.056038043650216765,
+          "ci95_hi": 0.010154188677580734,
+          "p_a_better_than_b": 0.93574,
+          "p_two_sided": 0.12852
+        },
+        "log_loss": {
+          "n_clusters": 19,
+          "n_boot": 50000,
+          "delta_point": -0.10978421349246047,
+          "ci95_lo": -0.17595853224011382,
+          "ci95_hi": 0.005665504011258412,
+          "p_a_better_than_b": 0.97038,
+          "p_two_sided": 0.05924
+        }
+      }
+    },
+    "GenomeSize_BUSCO_Ctrl__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.24218884268646126,
+          "ci95_lo": -0.3734483802710098,
+          "ci95_hi": -0.1331219200407869,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.6620081054991934,
+          "ci95_lo": -0.9932006864565229,
+          "ci95_hi": -0.39777123325289854,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.1529651663061141,
+          "ci95_lo": -0.23638753386224368,
+          "ci95_hi": -0.05728248197769105,
+          "p_a_better_than_b": 0.99922,
+          "p_two_sided": 0.00156
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.41757842866369715,
+          "ci95_lo": -0.6309862981350808,
+          "ci95_hi": -0.16733450580557138,
+          "p_a_better_than_b": 0.99966,
+          "p_two_sided": 0.00068
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.16936166257314697,
+          "ci95_lo": -0.26506428477189986,
+          "ci95_hi": -0.06771260916882645,
+          "p_a_better_than_b": 0.9997,
+          "p_two_sided": 0.0006
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.45204497720706777,
+          "ci95_lo": -0.6824249663739034,
+          "ci95_hi": -0.1968004636849961,
+          "p_a_better_than_b": 0.99988,
+          "p_two_sided": 0.00024
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.027758448852416163,
+          "ci95_lo": -0.059123796624031166,
+          "ci95_hi": 0.008556474548708233,
+          "p_a_better_than_b": 0.9441,
+          "p_two_sided": 0.1118
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.10733683716954988,
+          "ci95_lo": -0.17996663406941596,
+          "ci95_hi": -0.014418079956927685,
+          "p_a_better_than_b": 0.98528,
+          "p_two_sided": 0.02944
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.027376563069164285,
+          "ci95_lo": -0.059106479888122836,
+          "ci95_hi": 0.009952302361978157,
+          "p_a_better_than_b": 0.93786,
+          "p_two_sided": 0.12428
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.10566329124446563,
+          "ci95_lo": -0.18001990705060572,
+          "ci95_hi": -0.007906708919213926,
+          "p_a_better_than_b": 0.98066,
+          "p_two_sided": 0.03868
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.014604178016426082,
+          "ci95_lo": -0.033983988763847485,
+          "ci95_hi": -0.0004436312368078095,
+          "p_a_better_than_b": 0.97926,
+          "p_two_sided": 0.04148
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.03386248152296492,
+          "ci95_lo": -0.08237219084679392,
+          "ci95_hi": 0.0045818772892040945,
+          "p_a_better_than_b": 0.95534,
+          "p_two_sided": 0.08932
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.16756934432254017,
+          "ci95_lo": -0.25424458964381985,
+          "ci95_hi": -0.06886941095246304,
+          "p_a_better_than_b": 0.99996,
+          "p_two_sided": 8e-05
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.45144091018666205,
+          "ci95_lo": -0.6774042168726464,
+          "ci95_hi": -0.19172302073298203,
+          "p_a_better_than_b": 0.99994,
+          "p_two_sided": 0.00012
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.04236262686884225,
+          "ci95_lo": -0.07329883014049474,
+          "ci95_hi": -0.01294871560412296,
+          "p_a_better_than_b": 0.99658,
+          "p_two_sided": 0.00684
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.14119931869251479,
+          "ci95_lo": -0.21862538171553644,
+          "ci95_hi": -0.06146441645844159,
+          "p_a_better_than_b": 0.99906,
+          "p_two_sided": 0.00188
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.034515609053504356,
+          "ci95_lo": -0.060073078679245315,
+          "ci95_hi": -0.0070275543587775815,
+          "p_a_better_than_b": 0.99078,
+          "p_two_sided": 0.01844
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.1352345364919253,
+          "ci95_lo": -0.20386687666569547,
+          "ci95_hi": -0.05705140887674001,
+          "p_a_better_than_b": 0.99842,
+          "p_two_sided": 0.00316
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.01498606379967796,
+          "ci95_lo": -0.035107586668327036,
+          "ci95_hi": -0.00037814937210272866,
+          "p_a_better_than_b": 0.97876,
+          "p_two_sided": 0.04248
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.035536027448049165,
+          "ci95_lo": -0.08793908003849057,
+          "ci95_hi": 0.004571652186109884,
+          "p_a_better_than_b": 0.95562,
+          "p_two_sided": 0.08876
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.04236262686884225,
+          "ci95_lo": -0.07329883014049474,
+          "ci95_hi": -0.012948715604122958,
+          "p_a_better_than_b": 0.99658,
+          "p_two_sided": 0.00684
+        },
+        "log_loss": {
+          "n_clusters": 26,
+          "n_boot": 50000,
+          "delta_point": -0.14119931869251479,
+          "ci95_lo": -0.21862538171553644,
+          "ci95_hi": -0.06146441645844159,
+          "p_a_better_than_b": 0.99906,
+          "p_two_sided": 0.00188
+        }
+      }
+    },
+    "Pathway_Intersect__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.21631708852116066,
+          "ci95_lo": -0.2817992898278092,
+          "ci95_hi": -0.10137601436713678,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.571258292625628,
+          "ci95_lo": -0.7119822463871356,
+          "ci95_hi": -0.3342435338199856,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.10325850501470193,
+          "ci95_lo": -0.14999295534358872,
+          "ci95_hi": 0.006609126584984679,
+          "p_a_better_than_b": 0.94788,
+          "p_two_sided": 0.10424
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.27701123391826865,
+          "ci95_lo": -0.39782901680311716,
+          "ci95_hi": 0.001429450251742175,
+          "p_a_better_than_b": 0.97352,
+          "p_two_sided": 0.05296
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.12134488242022382,
+          "ci95_lo": -0.17538069014166321,
+          "ci95_hi": -0.00372251630357262,
+          "p_a_better_than_b": 0.9824,
+          "p_two_sided": 0.0352
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.31877329121706216,
+          "ci95_lo": -0.4505906786348459,
+          "ci95_hi": -0.03414492273458375,
+          "p_a_better_than_b": 0.994,
+          "p_two_sided": 0.012
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.03221134395584322,
+          "ci95_lo": -0.06180161571199693,
+          "ci95_hi": 0.019433130751304525,
+          "p_a_better_than_b": 0.8981,
+          "p_two_sided": 0.2038
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.12553663631300727,
+          "ci95_lo": -0.1997120264441223,
+          "ci95_hi": 0.0015468769176931706,
+          "p_a_better_than_b": 0.97392,
+          "p_two_sided": 0.05216
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.03221134395584322,
+          "ci95_lo": -0.06180161571199693,
+          "ci95_hi": 0.01943313075130453,
+          "p_a_better_than_b": 0.8981,
+          "p_two_sided": 0.2038
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.12553663631300727,
+          "ci95_lo": -0.1997120264441223,
+          "ci95_hi": 0.0015468769176931712,
+          "p_a_better_than_b": 0.97392,
+          "p_two_sided": 0.05216
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.03796971977404792,
+          "ci95_lo": -0.0669069264798325,
+          "ci95_hi": -0.011363576004264448,
+          "p_a_better_than_b": 0.9985,
+          "p_two_sided": 0.003
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.09152767529129643,
+          "ci95_lo": -0.16274941312909014,
+          "ci95_hi": -0.024987101140464,
+          "p_a_better_than_b": 0.9908,
+          "p_two_sided": 0.0184
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.14122822478874986,
+          "ci95_lo": -0.19419878392302042,
+          "ci95_hi": -0.017179053155424864,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.3685389092095651,
+          "ci95_lo": -0.5040180332847992,
+          "ci95_hi": -0.05567046369671759,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.07018106372989115,
+          "ci95_lo": -0.10356517027296246,
+          "ci95_hi": -0.01762681594881111,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.2170643116043037,
+          "ci95_lo": -0.299190952950411,
+          "ci95_hi": -0.0875505306391892,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.07469489879410683,
+          "ci95_lo": -0.11585408703890847,
+          "ci95_hi": -0.01948659903767881,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.2358660236922279,
+          "ci95_lo": -0.332786873453841,
+          "ci95_hi": -0.09925582055928188,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.03796971977404792,
+          "ci95_lo": -0.0669069264798325,
+          "ci95_hi": -0.01136357600426447,
+          "p_a_better_than_b": 0.9985,
+          "p_two_sided": 0.003
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.09152767529129643,
+          "ci95_lo": -0.1627494131290902,
+          "ci95_hi": -0.024987101140464,
+          "p_a_better_than_b": 0.9908,
+          "p_two_sided": 0.0184
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.07018106372989115,
+          "ci95_lo": -0.10356517027296246,
+          "ci95_hi": -0.01762681594881111,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 17,
+          "n_boot": 50000,
+          "delta_point": -0.2170643116043037,
+          "ci95_lo": -0.299190952950411,
+          "ci95_hi": -0.0875505306391892,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      }
+    },
+    "Pathway_Intersect__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.2512855153262814,
+          "ci95_lo": -0.3567893517614259,
+          "ci95_hi": -0.1515573404357943,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.6540093647125312,
+          "ci95_lo": -0.8990031069037999,
+          "ci95_hi": -0.420374868034077,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.13625294364251986,
+          "ci95_lo": -0.19631088182810424,
+          "ci95_hi": -0.05622939360041802,
+          "p_a_better_than_b": 0.99946,
+          "p_two_sided": 0.00108
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.36419656473818673,
+          "ci95_lo": -0.5107024557306661,
+          "ci95_hi": -0.1678298681968612,
+          "p_a_better_than_b": 0.99988,
+          "p_two_sided": 0.00024
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.16071170834759865,
+          "ci95_lo": -0.22470670863808365,
+          "ci95_hi": -0.07681310746976318,
+          "p_a_better_than_b": 0.99994,
+          "p_two_sided": 0.00012
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.4202405042173142,
+          "ci95_lo": -0.5724995507942369,
+          "ci95_hi": -0.220242212693034,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.034971031863878864,
+          "ci95_lo": -0.07017929791782497,
+          "ci95_hi": -0.003934032538393231,
+          "p_a_better_than_b": 0.98494,
+          "p_two_sided": 0.03012
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.12758315346504637,
+          "ci95_lo": -0.21049921567339955,
+          "ci95_hi": -0.04877525853749647,
+          "p_a_better_than_b": 0.99832,
+          "p_two_sided": 0.00336
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.03505883442886786,
+          "ci95_lo": -0.07035424531108185,
+          "ci95_hi": -0.004020601253664169,
+          "p_a_better_than_b": 0.98508,
+          "p_two_sided": 0.02984
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.12776825873734693,
+          "ci95_lo": -0.21080360245499372,
+          "ci95_hi": -0.04881483794636105,
+          "p_a_better_than_b": 0.99834,
+          "p_two_sided": 0.00332
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.038883850180655294,
+          "ci95_lo": -0.07724359965431286,
+          "ci95_hi": -0.006404942412030833,
+          "p_a_better_than_b": 0.9993,
+          "p_two_sided": 0.0014
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.09733543383123205,
+          "ci95_lo": -0.20197935368102155,
+          "ci95_hi": -0.010034624511341876,
+          "p_a_better_than_b": 0.98942,
+          "p_two_sided": 0.02116
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.17513679382317515,
+          "ci95_lo": -0.24106684798074884,
+          "ci95_hi": -0.08591940324841651,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.46153199856941873,
+          "ci95_lo": -0.6283817841906778,
+          "ci95_hi": -0.23591343367146403,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.07385488204453416,
+          "ci95_lo": -0.11053544106125958,
+          "ci95_hi": -0.04222777118110088,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.22491858729627842,
+          "ci95_lo": -0.31072161349151334,
+          "ci95_hi": -0.14685757530998475,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.07600999484979146,
+          "ci95_lo": -0.11830142286627342,
+          "ci95_hi": -0.040875200772553646,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.24052610474306726,
+          "ci95_lo": -0.3381642789128598,
+          "ci95_hi": -0.1563816789218911,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.038796047615666296,
+          "ci95_lo": -0.07710832494338628,
+          "ci95_hi": -0.006277094943124348,
+          "p_a_better_than_b": 0.9993,
+          "p_two_sided": 0.0014
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.09715032855893149,
+          "ci95_lo": -0.20175093927750595,
+          "ci95_hi": -0.009892745098763698,
+          "p_a_better_than_b": 0.9894,
+          "p_two_sided": 0.0212
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.07385488204453416,
+          "ci95_lo": -0.11053544106125958,
+          "ci95_hi": -0.04222777118110088,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 24,
+          "n_boot": 50000,
+          "delta_point": -0.22491858729627842,
+          "ci95_lo": -0.31072161349151334,
+          "ci95_hi": -0.14685757530998475,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      }
+    },
+    "Pathway_Intersect_With_Elephant__LOOO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.20135503282446057,
+          "ci95_lo": -0.26407543522846544,
+          "ci95_hi": -0.07729789004371923,
+          "p_a_better_than_b": 0.99954,
+          "p_two_sided": 0.00092
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.49897780025682104,
+          "ci95_lo": -0.6526498792691638,
+          "ci95_hi": -0.150949198131346,
+          "p_a_better_than_b": 0.99448,
+          "p_two_sided": 0.01104
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.10354424785784783,
+          "ci95_lo": -0.1485557417847888,
+          "ci95_hi": -0.005482293757830323,
+          "p_a_better_than_b": 0.99438,
+          "p_two_sided": 0.01124
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.2881016003542577,
+          "ci95_lo": -0.39204098193384534,
+          "ci95_hi": -0.06219536411350249,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.12245875674381831,
+          "ci95_lo": -0.1731621740656818,
+          "ci95_hi": -0.015078167489357624,
+          "p_a_better_than_b": 0.99942,
+          "p_two_sided": 0.00116
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.33089415477398487,
+          "ci95_lo": -0.4444705195489687,
+          "ci95_hi": -0.09676877300273865,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.03987361238934842,
+          "ci95_lo": -0.06592710652227562,
+          "ci95_hi": 0.0025215322568404213,
+          "p_a_better_than_b": 0.96772,
+          "p_two_sided": 0.06456
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.13470668906647512,
+          "ci95_lo": -0.2085985854055004,
+          "ci95_hi": 0.0011745059475781615,
+          "p_a_better_than_b": 0.97414,
+          "p_two_sided": 0.05172
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.04000464508986921,
+          "ci95_lo": -0.06589876647448735,
+          "ci95_hi": 0.0024217723355937416,
+          "p_a_better_than_b": 0.96816,
+          "p_two_sided": 0.06368
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.1352384126258913,
+          "ci95_lo": -0.2086645210473939,
+          "ci95_hi": 0.0005707754454506227,
+          "p_a_better_than_b": 0.97454,
+          "p_two_sided": 0.05092
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.03793366180316063,
+          "ci95_lo": -0.05838692955653108,
+          "ci95_hi": -0.013737305951573742,
+          "p_a_better_than_b": 0.9992,
+          "p_two_sided": 0.0016
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.09694620583197694,
+          "ci95_lo": -0.15638380138120866,
+          "ci95_hi": -0.0346370155991236,
+          "p_a_better_than_b": 0.99676,
+          "p_two_sided": 0.00648
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.14147790966100846,
+          "ci95_lo": -0.19395877318353677,
+          "ci95_hi": -0.025486301260435624,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.3850478061862347,
+          "ci95_lo": -0.5046400932437468,
+          "ci95_hi": -0.12032769564866538,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.07780727419250905,
+          "ci95_lo": -0.11032037092240217,
+          "ci95_hi": -0.030757099259203637,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.23165289489845206,
+          "ci95_lo": -0.3073855800770033,
+          "ci95_hi": -0.10677021673359251,
+          "p_a_better_than_b": 0.99972,
+          "p_two_sided": 0.00056
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.07584758600984293,
+          "ci95_lo": -0.11399987638978377,
+          "ci95_hi": -0.025420286135734476,
+          "p_a_better_than_b": 0.99988,
+          "p_two_sided": 0.00024
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.22405841888669994,
+          "ci95_lo": -0.31476183888962656,
+          "ci95_hi": -0.07600667304036825,
+          "p_a_better_than_b": 0.99766,
+          "p_two_sided": 0.00468
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.03780262910263984,
+          "ci95_lo": -0.058389716035073334,
+          "ci95_hi": -0.013556974385524438,
+          "p_a_better_than_b": 0.99916,
+          "p_two_sided": 0.00168
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.09641448227256075,
+          "ci95_lo": -0.15588098490660335,
+          "ci95_hi": -0.03416998879064731,
+          "p_a_better_than_b": 0.99664,
+          "p_two_sided": 0.00672
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.07780727419250905,
+          "ci95_lo": -0.11032037092240217,
+          "ci95_hi": -0.030757099259203637,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 18,
+          "n_boot": 50000,
+          "delta_point": -0.23165289489845206,
+          "ci95_lo": -0.3073855800770033,
+          "ci95_hi": -0.10677021673359248,
+          "p_a_better_than_b": 0.99972,
+          "p_two_sided": 0.00056
+        }
+      }
+    },
+    "Pathway_Intersect_With_Elephant__LOCO": {
+      "L2_Tree_V1R_vs_L0_Tree": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.23270095382541184,
+          "ci95_lo": -0.33836007429526094,
+          "ci95_hi": -0.1287078136083534,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.5718193582860956,
+          "ci95_lo": -0.827320323457376,
+          "ci95_hi": -0.3000678198089757,
+          "p_a_better_than_b": 0.99992,
+          "p_two_sided": 0.00016
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.14634992728287824,
+          "ci95_lo": -0.2049287556886819,
+          "ci95_hi": -0.0672158569256608,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.3912179174985313,
+          "ci95_lo": -0.5244881026955744,
+          "ci95_hi": -0.2163982674920389,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L1_Tree_OR": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.15974091985950278,
+          "ci95_lo": -0.2198888828670514,
+          "ci95_hi": -0.08111073809012695,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.4137687342699041,
+          "ci95_lo": -0.5491931135280854,
+          "ci95_hi": -0.24140901998728978,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L2_Tree_V1R_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.04247129160206824,
+          "ci95_lo": -0.07772344727891967,
+          "ci95_hi": -0.015210244217043522,
+          "p_a_better_than_b": 0.99858,
+          "p_two_sided": 0.00284
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.13604188091609734,
+          "ci95_lo": -0.2322836971964669,
+          "ci95_hi": -0.05097317722966347,
+          "p_a_better_than_b": 0.99806,
+          "p_two_sided": 0.00388
+        }
+      },
+      "L2_V1R_Only_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.04268922939734766,
+          "ci95_lo": -0.07802597169040658,
+          "ci95_hi": -0.015285746293189541,
+          "p_a_better_than_b": 0.99858,
+          "p_two_sided": 0.00284
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.13674493791640469,
+          "ci95_lo": -0.2333594153525687,
+          "ci95_hi": -0.05131364285532053,
+          "p_a_better_than_b": 0.99808,
+          "p_two_sided": 0.00384
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L2_Tree_V1R": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.04264291153685047,
+          "ci95_lo": -0.0794467932204944,
+          "ci95_hi": -0.011445608635887481,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.11520834992515235,
+          "ci95_lo": -0.21671521861451512,
+          "ci95_hi": -0.029452959577494053,
+          "p_a_better_than_b": 0.99866,
+          "p_two_sided": 0.00268
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L1_Tree_Total": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.18899283881972873,
+          "ci95_lo": -0.25400838917751795,
+          "ci95_hi": -0.09754561424672628,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.5064262674236836,
+          "ci95_lo": -0.656102331058104,
+          "ci95_hi": -0.29903077715578197,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.08511420313891871,
+          "ci95_lo": -0.12365884503833066,
+          "ci95_hi": -0.05191679055268729,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.2512502308412497,
+          "ci95_lo": -0.34721828228648144,
+          "ci95_hi": -0.16716046178511162,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Pathway_V1R_TRPC2_vs_L4_Clean_Seq_Full": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.083980600559326,
+          "ci95_lo": -0.13680798881195388,
+          "ci95_hi": -0.042875507929354496,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.24654626260933765,
+          "ci95_lo": -0.36462989979445803,
+          "ci95_hi": -0.14206951962655157,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      },
+      "L3_Rule_Formula_vs_L2_V1R_Only": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.04242497374157105,
+          "ci95_lo": -0.07933013503485392,
+          "ci95_hi": -0.011218069626446541,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.114505292924845,
+          "ci95_lo": -0.21643420724382476,
+          "ci95_hi": -0.028553809004900198,
+          "p_a_better_than_b": 0.99848,
+          "p_two_sided": 0.00304
+        }
+      },
+      "L3_Rule_Formula_vs_L4_Full_Clean_Receptor": {
+        "brier": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.08511420313891871,
+          "ci95_lo": -0.12365884503833066,
+          "ci95_hi": -0.05191679055268729,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        },
+        "log_loss": {
+          "n_clusters": 25,
+          "n_boot": 50000,
+          "delta_point": -0.2512502308412497,
+          "ci95_lo": -0.34721828228648144,
+          "ci95_hi": -0.16716046178511162,
+          "p_a_better_than_b": 1.0,
+          "p_two_sided": 0.0
+        }
+      }
+    }
+  },
+  "threestate_cluster_bootstraps_50k": {
+    "ThreeState_Primary": {
+      "M3_Tree_V1R_V2R_vs_M3_Tree": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.7044530371201531,
+          "ci95_lo": -0.9147780846710112,
+          "ci95_hi": -0.348237967831031,
+          "p_a_better_than_b": 0.99828,
+          "p_two_sided": 0.00344
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -1.145302126638551,
+          "ci95_lo": -1.588716937527886,
+          "ci95_hi": -0.5421181439703532,
+          "p_a_better_than_b": 0.998,
+          "p_two_sided": 0.004
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.33330625945684433,
+          "ci95_lo": -0.5905884546241933,
+          "ci95_hi": 0.014417121066302526,
+          "p_a_better_than_b": 0.97198,
+          "p_two_sided": 0.05604
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.528345748985165,
+          "ci95_lo": -0.8724356500290088,
+          "ci95_hi": 0.022363570155403703,
+          "p_a_better_than_b": 0.972,
+          "p_two_sided": 0.056
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.10079662554816363,
+          "ci95_lo": -0.2719246808451897,
+          "ci95_hi": -0.005748277803125189,
+          "p_a_better_than_b": 0.98304,
+          "p_two_sided": 0.03392
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.19552346322372427,
+          "ci95_lo": -0.5536347879233386,
+          "ci95_hi": -0.02340560709241502,
+          "p_a_better_than_b": 0.98896,
+          "p_two_sided": 0.02208
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.012875647441208782,
+          "ci95_lo": -0.1629003429821671,
+          "ci95_hi": 0.24679010137112112,
+          "p_a_better_than_b": 0.55022,
+          "p_two_sided": 0.89956
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.09360833000600033,
+          "ci95_lo": -0.3190402010603414,
+          "ci95_hi": 0.3380785435689721,
+          "p_a_better_than_b": 0.72188,
+          "p_two_sided": 0.55624
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.37043962933896557,
+          "ci95_lo": -0.6023733201730481,
+          "ci95_hi": -0.13126290691818904,
+          "p_a_better_than_b": 0.99664,
+          "p_two_sided": 0.00672
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.564838647316873,
+          "ci95_lo": -0.8264399934363853,
+          "ci95_hi": -0.27908447484206683,
+          "p_a_better_than_b": 0.9989,
+          "p_two_sided": 0.0022
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.13792999543028486,
+          "ci95_lo": -0.3602964079635699,
+          "ci95_hi": -0.036335046735416654,
+          "p_a_better_than_b": 0.99934,
+          "p_two_sided": 0.00132
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.23201636155543237,
+          "ci95_lo": -0.7115053920531947,
+          "ci95_hi": -0.04576449099944323,
+          "p_a_better_than_b": 0.99796,
+          "p_two_sided": 0.00408
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.05000901732333002,
+          "ci95_lo": -0.182400474623048,
+          "ci95_hi": 0.11870149809006622,
+          "p_a_better_than_b": 0.7236,
+          "p_two_sided": 0.5528
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.13010122833770843,
+          "ci95_lo": -0.31006011946784623,
+          "ci95_hi": 0.06871415711425716,
+          "p_a_better_than_b": 0.89406,
+          "p_two_sided": 0.21188
+        }
+      },
+      "M3_Rule_2Axis_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.019282753050173296,
+          "ci95_lo": -0.1649120018324009,
+          "ci95_hi": 0.19844043598115452,
+          "p_a_better_than_b": 0.5749,
+          "p_two_sided": 0.8502
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.0795903587125566,
+          "ci95_lo": -0.28545939923108926,
+          "ci95_hi": 0.2211032402956779,
+          "p_a_better_than_b": 0.72976,
+          "p_two_sided": 0.54048
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Rule_2Axis_Pathway": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.046838532919435794,
+          "ci95_lo": -0.17610631432048932,
+          "ci95_hi": 0.013069656018186273,
+          "p_a_better_than_b": 0.73002,
+          "p_two_sided": 0.53996
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.056187912439167265,
+          "ci95_lo": -0.1981726776509443,
+          "ci95_hi": 0.027192920318524723,
+          "p_a_better_than_b": 0.83668,
+          "p_two_sided": 0.32664
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.4172781622584013,
+          "ci95_lo": -0.6393772010879033,
+          "ci95_hi": -0.19930372076229658,
+          "p_a_better_than_b": 0.9984,
+          "p_two_sided": 0.0032
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.6210265597560403,
+          "ci95_lo": -0.8888056149953709,
+          "ci95_hi": -0.322309685967161,
+          "p_a_better_than_b": 0.99854,
+          "p_two_sided": 0.00292
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.18476852834972066,
+          "ci95_lo": -0.42822977009482643,
+          "ci95_hi": -0.062497922996286315,
+          "p_a_better_than_b": 0.99992,
+          "p_two_sided": 0.00016
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.28820427399459964,
+          "ci95_lo": -0.7679322410128925,
+          "ci95_hi": -0.0848344942901149,
+          "p_a_better_than_b": 0.99978,
+          "p_two_sided": 0.00044
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.09684755024276581,
+          "ci95_lo": -0.20706763570587047,
+          "ci95_hi": 0.03873629771950815,
+          "p_a_better_than_b": 0.92532,
+          "p_two_sided": 0.14936
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.1862891407768757,
+          "ci95_lo": -0.4076452576981363,
+          "ci95_hi": 0.061788625588452564,
+          "p_a_better_than_b": 0.93582,
+          "p_two_sided": 0.12836
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Clean_Seq_Full": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.057197532573044274,
+          "ci95_lo": -0.16420591879736454,
+          "ci95_hi": 0.10036373783786026,
+          "p_a_better_than_b": 0.78636,
+          "p_two_sided": 0.42728
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.08429135682817834,
+          "ci95_lo": -0.25626253012463945,
+          "ci95_hi": 0.17217806863892765,
+          "p_a_better_than_b": 0.75766,
+          "p_two_sided": 0.48468
+        }
+      },
+      "M3_Rule_2Axis_Modular_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.052791657027324274,
+          "ci95_lo": -0.18832178861361615,
+          "ci95_hi": 0.161336297447565,
+          "p_a_better_than_b": 0.73102,
+          "p_two_sided": 0.53796
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.11377315956620215,
+          "ci95_lo": -0.36740170281260315,
+          "ci95_hi": 0.25587476874015547,
+          "p_a_better_than_b": 0.7714,
+          "p_two_sided": 0.4572
+        }
+      }
+    },
+    "ThreeState_All_InTree": {
+      "M3_Tree_V1R_V2R_vs_M3_Tree": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.5794361830150621,
+          "ci95_lo": -0.8078790763953646,
+          "ci95_hi": -0.37031607492188146,
+          "p_a_better_than_b": 0.99966,
+          "p_two_sided": 0.00068
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.9440986465256864,
+          "ci95_lo": -1.4387659009106066,
+          "ci95_hi": -0.4461428479940155,
+          "p_a_better_than_b": 0.99738,
+          "p_two_sided": 0.00524
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.35506673681128625,
+          "ci95_lo": -0.5859285296522273,
+          "ci95_hi": -0.15720515286877768,
+          "p_a_better_than_b": 0.9994,
+          "p_two_sided": 0.0012
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.6271972061912839,
+          "ci95_lo": -1.0234695462294696,
+          "ci95_hi": -0.36324762040058,
+          "p_a_better_than_b": 0.99996,
+          "p_two_sided": 8e-05
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.11436913298109086,
+          "ci95_lo": -0.2763857712508471,
+          "ci95_hi": -0.008414214719635214,
+          "p_a_better_than_b": 0.98446,
+          "p_two_sided": 0.03108
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.23444062918428854,
+          "ci95_lo": -0.5154975889136191,
+          "ci95_hi": -0.08641642393674108,
+          "p_a_better_than_b": 0.99984,
+          "p_two_sided": 0.00032
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.01294895437280491,
+          "ci95_lo": -0.12049957547525966,
+          "ci95_hi": 0.14428772998097023,
+          "p_a_better_than_b": 0.57016,
+          "p_two_sided": 0.85968
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.08021435024252388,
+          "ci95_lo": -0.2242109582268652,
+          "ci95_hi": 0.14030585426315992,
+          "p_a_better_than_b": 0.79316,
+          "p_two_sided": 0.41368
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.3561709758421927,
+          "ci95_lo": -0.581709272689171,
+          "ci95_hi": -0.18067994516033356,
+          "p_a_better_than_b": 0.99978,
+          "p_two_sided": 0.00044
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.6258980339377775,
+          "ci95_lo": -1.091591832393791,
+          "ci95_hi": -0.35897977624344446,
+          "p_a_better_than_b": 0.99998,
+          "p_two_sided": 4e-05
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.11547337201199734,
+          "ci95_lo": -0.2804559498816941,
+          "ci95_hi": -0.01750456739427414,
+          "p_a_better_than_b": 0.99084,
+          "p_two_sided": 0.01832
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.2331414569307822,
+          "ci95_lo": -0.644444845250461,
+          "ci95_hi": -0.06391303734001912,
+          "p_a_better_than_b": 0.99864,
+          "p_two_sided": 0.00272
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.01405319340371139,
+          "ci95_lo": -0.13432483467103146,
+          "ci95_hi": 0.14720659412762677,
+          "p_a_better_than_b": 0.58732,
+          "p_two_sided": 0.82536
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.07891517798901754,
+          "ci95_lo": -0.24361664368438757,
+          "ci95_hi": 0.06424211441832686,
+          "p_a_better_than_b": 0.83398,
+          "p_two_sided": 0.33204
+        }
+      },
+      "M3_Rule_2Axis_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": 0.005299947437540586,
+          "ci95_lo": -0.11637397288998678,
+          "ci95_hi": 0.18194718548412483,
+          "p_a_better_than_b": 0.46386,
+          "p_two_sided": 0.92772
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.06195296479582396,
+          "ci95_lo": -0.22685139871174295,
+          "ci95_hi": 0.10699203708478834,
+          "p_a_better_than_b": 0.74928,
+          "p_two_sided": 0.50144
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Rule_2Axis_Pathway": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.045110267465497914,
+          "ci95_lo": -0.18398230610735924,
+          "ci95_hi": 0.030430066822500563,
+          "p_a_better_than_b": 0.75914,
+          "p_two_sided": 0.48172
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.04332821300623507,
+          "ci95_lo": -0.20359878419387614,
+          "ci95_hi": 0.09046203920579246,
+          "p_a_better_than_b": 0.7197,
+          "p_two_sided": 0.5606
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.40128124330769066,
+          "ci95_lo": -0.6428377666092943,
+          "ci95_hi": -0.2142234928658367,
+          "p_a_better_than_b": 0.9994,
+          "p_two_sided": 0.0012
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.6692262469440127,
+          "ci95_lo": -1.129641536367878,
+          "ci95_hi": -0.37794603782557773,
+          "p_a_better_than_b": 0.99994,
+          "p_two_sided": 0.00012
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.16058363947749527,
+          "ci95_lo": -0.3788089127527622,
+          "ci95_hi": -0.017595001162949132,
+          "p_a_better_than_b": 0.98648,
+          "p_two_sided": 0.02704
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.27646966993701727,
+          "ci95_lo": -0.6902472134571359,
+          "ci95_hi": -0.0766115647090251,
+          "p_a_better_than_b": 0.9975,
+          "p_two_sided": 0.005
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.0591634608692093,
+          "ci95_lo": -0.14930769942999925,
+          "ci95_hi": 0.041646243947698496,
+          "p_a_better_than_b": 0.88532,
+          "p_two_sided": 0.22936
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.12224339099525261,
+          "ci95_lo": -0.29494874916101266,
+          "ci95_hi": 0.05675353294198782,
+          "p_a_better_than_b": 0.91724,
+          "p_two_sided": 0.16552
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Clean_Seq_Full": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.021764415306559606,
+          "ci95_lo": -0.09517085650964606,
+          "ci95_hi": 0.0865410988061092,
+          "p_a_better_than_b": 0.69782,
+          "p_two_sided": 0.60436
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.015219641109574356,
+          "ci95_lo": -0.13983946755272628,
+          "ci95_hi": 0.1981079976277865,
+          "p_a_better_than_b": 0.57474,
+          "p_two_sided": 0.85052
+        }
+      },
+      "M3_Rule_2Axis_Modular_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.028633095943116582,
+          "ci95_lo": -0.1348260756783195,
+          "ci95_hi": 0.13234874754005166,
+          "p_a_better_than_b": 0.6772,
+          "p_two_sided": 0.6456
+        },
+        "log_loss": {
+          "n_clusters": 12,
+          "n_boot": 50000,
+          "delta_point": -0.07599946192304752,
+          "ci95_lo": -0.2635636052953912,
+          "ci95_hi": 0.1719439879137797,
+          "p_a_better_than_b": 0.76458,
+          "p_two_sided": 0.47084
+        }
+      }
+    },
+    "ThreeState_BUSCO90": {
+      "M3_Tree_V1R_V2R_vs_M3_Tree": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.6570853382598085,
+          "ci95_lo": -0.8776491495110189,
+          "ci95_hi": -0.34134136838284057,
+          "p_a_better_than_b": 0.99872,
+          "p_two_sided": 0.00256
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -1.0892028622682752,
+          "ci95_lo": -1.5526157159354805,
+          "ci95_hi": -0.5286228441421909,
+          "p_a_better_than_b": 0.99844,
+          "p_two_sided": 0.00312
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.3624031408530356,
+          "ci95_lo": -0.6504099870648558,
+          "ci95_hi": 0.01179363077627508,
+          "p_a_better_than_b": 0.97234,
+          "p_two_sided": 0.05532
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.5765922039436919,
+          "ci95_lo": -0.9820578256040812,
+          "ci95_hi": 0.013804769849969546,
+          "p_a_better_than_b": 0.9727,
+          "p_two_sided": 0.0546
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.10910535657417406,
+          "ci95_lo": -0.27273505865972664,
+          "ci95_hi": -0.004751810310512498,
+          "p_a_better_than_b": 0.981,
+          "p_two_sided": 0.038
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.21667080427407143,
+          "ci95_lo": -0.5783258401227979,
+          "ci95_hi": -0.023161110500012815,
+          "p_a_better_than_b": 0.98722,
+          "p_two_sided": 0.02556
+        }
+      },
+      "M3_Tree_V1R_V2R_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.07067632531847741,
+          "ci95_lo": -0.08157183401696524,
+          "ci95_hi": 0.3081297085614671,
+          "p_a_better_than_b": 0.20182,
+          "p_two_sided": 0.40364
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.07147943183939984,
+          "ci95_lo": -0.1886926179519342,
+          "ci95_hi": 0.48443160858481926,
+          "p_a_better_than_b": 0.33902,
+          "p_two_sided": 0.67804
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.4024005531899827,
+          "ci95_lo": -0.663498610835223,
+          "ci95_hi": -0.13163910965122105,
+          "p_a_better_than_b": 0.99692,
+          "p_two_sided": 0.00616
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.6179173208083455,
+          "ci95_lo": -0.93857998726367,
+          "ci95_hi": -0.27823963244853406,
+          "p_a_better_than_b": 0.99898,
+          "p_two_sided": 0.00204
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.14910276891112112,
+          "ci95_lo": -0.36220318293750087,
+          "ci95_hi": -0.03790871863302724,
+          "p_a_better_than_b": 0.9988,
+          "p_two_sided": 0.0024
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.25799592113872494,
+          "ci95_lo": -0.734536693594397,
+          "ci95_hi": -0.0521977343373387,
+          "p_a_better_than_b": 0.99786,
+          "p_two_sided": 0.00428
+        }
+      },
+      "M3_Rule_2Axis_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.030678912981530346,
+          "ci95_lo": -0.1056348885207144,
+          "ci95_hi": 0.16560444168067429,
+          "p_a_better_than_b": 0.31456,
+          "p_two_sided": 0.62912
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.030154314974746327,
+          "ci95_lo": -0.18375462383622504,
+          "ci95_hi": 0.20139761928433514,
+          "p_a_better_than_b": 0.3553,
+          "p_two_sided": 0.7106
+        }
+      },
+      "M3_Rule_2Axis_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.07383507224947013,
+          "ci95_lo": -0.08072358130267367,
+          "ci95_hi": 0.2797329814003637,
+          "p_a_better_than_b": 0.17346,
+          "p_two_sided": 0.34692
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.10345904161601857,
+          "ci95_lo": -0.138943514158288,
+          "ci95_hi": 0.40696983435139883,
+          "p_a_better_than_b": 0.19158,
+          "p_two_sided": 0.38316
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Rule_2Axis_Pathway": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.03859533001274648,
+          "ci95_lo": -0.13616284068550955,
+          "ci95_hi": 0.013581462395936621,
+          "p_a_better_than_b": 0.71044,
+          "p_two_sided": 0.57912
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.04537139938132592,
+          "ci95_lo": -0.1556525452850519,
+          "ci95_hi": 0.025116365768527434,
+          "p_a_better_than_b": 0.80614,
+          "p_two_sided": 0.38772
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_OLR": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.4409958832027292,
+          "ci95_lo": -0.6846221674033195,
+          "ci95_hi": -0.18703765090821078,
+          "p_a_better_than_b": 0.99836,
+          "p_two_sided": 0.00328
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.6632887201896714,
+          "ci95_lo": -0.9776431840943212,
+          "ci95_hi": -0.3162739703382815,
+          "p_a_better_than_b": 0.9987,
+          "p_two_sided": 0.0026
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Tree_V1R": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.1876980989238676,
+          "ci95_lo": -0.4000246817870167,
+          "ci95_hi": -0.06786005201861396,
+          "p_a_better_than_b": 0.9999,
+          "p_two_sided": 0.0002
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.3033673205200509,
+          "ci95_lo": -0.7710648638377763,
+          "ci95_hi": -0.0904757186295815,
+          "p_a_better_than_b": 0.99968,
+          "p_two_sided": 0.00064
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.007916417031216136,
+          "ci95_lo": -0.12850462080415087,
+          "ci95_hi": 0.1030505889191817,
+          "p_a_better_than_b": 0.57834,
+          "p_two_sided": 0.84332
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": -0.015217084406579595,
+          "ci95_lo": -0.22770546117040621,
+          "ci95_hi": 0.16535347137036085,
+          "p_a_better_than_b": 0.57342,
+          "p_two_sided": 0.85316
+        }
+      },
+      "M3_Rule_2Axis_Modular_Pathway_vs_M3_Clean_Seq_Full": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.013469706696617234,
+          "ci95_lo": -0.08783831933008947,
+          "ci95_hi": 0.1302316760880367,
+          "p_a_better_than_b": 0.3944,
+          "p_two_sided": 0.7888
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.025702645209784852,
+          "ci95_lo": -0.1330148599095159,
+          "ci95_hi": 0.21410520448014245,
+          "p_a_better_than_b": 0.37464,
+          "p_two_sided": 0.74928
+        }
+      },
+      "M3_Rule_2Axis_Modular_Receptor_vs_M3_Full_Clean_Receptor": {
+        "multinomial_brier": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.04350597958228884,
+          "ci95_lo": -0.10086405863275719,
+          "ci95_hi": 0.2344588781393098,
+          "p_a_better_than_b": 0.28474,
+          "p_two_sided": 0.56948
+        },
+        "log_loss": {
+          "n_clusters": 11,
+          "n_boot": 50000,
+          "delta_point": 0.06010180838429849,
+          "ci95_lo": -0.18671235651681456,
+          "ci95_hi": 0.36214660929257037,
+          "p_a_better_than_b": 0.32134,
+          "p_two_sided": 0.64268
+        }
+      }
+    }
+  },
+  "atlas_501_summary": {
+    "n_total_in_tree": 501,
+    "observation_status_counts": {
+      "unverified_forecast": 387,
+      "observed_aob_and_zonation": 63,
+      "observed_aob_zonation_unverified": 51
+    },
+    "unverified_forecast_pred3_Tree_V1R_V2R": {
+      "uniform": 225,
+      "absent": 83,
+      "bipartite": 79
+    },
+    "unverified_forecast_pred3_Rule_Pathway": {
+      "uniform": 221,
+      "absent": 83,
+      "bipartite": 83
+    }
+  }
+}
